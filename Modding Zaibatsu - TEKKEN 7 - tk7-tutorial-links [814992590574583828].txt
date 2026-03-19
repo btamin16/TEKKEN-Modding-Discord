@@ -1,0 +1,960 @@
+==============================================================
+Guild: Modding Zaibatsu
+Channel: TEKKEN 7 / tk7-tutorial-links
+==============================================================
+
+[2/26/2021 2:49 PM] a5tronomy
+https://tekkenmods.com/guide/18/referencing-particle-effects
+
+{Embed}
+https://tekkenmods.com/guide/18/referencing-particle-effects
+Referencing Particle Effects
+This tutorial will teach you how to reference already existing particle effects with the help of the custom UE4 build in order to add them to your stage mod.
+https://images-ext-1.discordapp.net/external/_qJnlE78o8C9UN3ChALTP6bAm-VNaeqsfy2hbr_EzAM/https/tekkenmods.com/user-content/3/posts/18/thumbnails/00e26e9849061197-960x540.jpg
+
+{Reactions}
+10outof10 (2) 👀 (2) gday
+
+[2/27/2021 6:19 AM] a5tronomy
+https://tekkenmods.com/guide/19/decrypt-encrypt-files
+
+{Embed}
+https://tekkenmods.com/guide/19/decrypt-encrypt-files
+Decrypt & Encrypt Files
+This tutorial will teach you how to decrypt and encrypt TEKKEN 7s files manually.
+https://images-ext-1.discordapp.net/external/2DhHTDfAyqwef0p3hMz9ZPqad5b1BDf3YGXppoYVnEA/https/tekkenmods.com/user-content/3/posts/19/thumbnails/ac8cb44832b42a1d-993x460.jpg
+
+{Reactions}
+atpGasm (6) yeaaaBoi (2)
+
+[3/24/2021 11:35 AM] a5tronomy
+https://tekkenmods.com/guide/1/tekken-7-hex-editing-colors
+
+{Embed}
+https://tekkenmods.com/guide/1/tekken-7-hex-editing-colors
+Tekken 7 – Hex Editing Colors
+[Guide written by M P L – Matt, provided by aStronomy]
+https://images-ext-1.discordapp.net/external/NkOCh1qDAwYOSe5bUGBnTgZMbRnxYjmqzpESWpjun1o/https/tekkenmods.com/user-content/18/posts/1/thumbnails/f0a232bc31e91d07-454x455.jpg
+
+
+[3/24/2021 11:36 AM] a5tronomy
+https://tekkenmods.com/guide/2/tekken-7-editing-sound-files
+
+{Embed}
+https://tekkenmods.com/guide/2/tekken-7-editing-sound-files
+Tekken 7 - Editing Sound Files
+[Tutorial written by Labryz, provided by a5tronomy. Edited and revised by DennisStanistan]
+https://images-ext-1.discordapp.net/external/F0Yqz_06WlgCMsm5Kd3tBUoPB4VkrrRmZ2KJci5n3t4/https/tekkenmods.com/user-content/18/posts/2/thumbnails/6ceb48da5973219a-640x360.jpg
+
+{Reactions}
+yeaaaBoi 👍
+
+[3/24/2021 11:36 AM] a5tronomy
+https://tekkenmods.com/guide/3/tekken-7-how-to-swap-longer-hair
+
+{Embed}
+https://tekkenmods.com/guide/3/tekken-7-how-to-swap-longer-hair
+Tekken 7 – How to swap longer hair
+If you tried to swap e.g. Lili’s 1P hair before, you probably noticed that the hair became static once you swapped the meshes. This was due to the fact that there was no physics asset linked to the hair mesh.
+https://images-ext-1.discordapp.net/external/bveXLZJRusPUQDlTo0dFlUzrRwO_E6ks1REERNeFdzQ/https/tekkenmods.com/user-content/18/posts/3/thumbnails/2a670702f51116f6-375x375.jpg
+
+
+[3/24/2021 11:36 AM] a5tronomy
+https://tekkenmods.com/guide/4/tekken-7-creating-a-custom-cci-setup
+
+{Embed}
+https://tekkenmods.com/guide/4/tekken-7-creating-a-custom-cci-setup
+Tekken 7 – Creating a custom CCI-setup
+By creating a custom CCI-setup, we can force the game to load multiple meshes in while having only one specific item selected.
+https://images-ext-1.discordapp.net/external/6HsAdGSWMfE76kFI_B8uY9PqMaCiSt5JLH1iLWEl0y0/https/tekkenmods.com/user-content/18/posts/4/thumbnails/0c06c1d7cb8d40e2-512x288.jpg
+
+{Reactions}
+Spook
+
+[3/24/2021 11:36 AM] a5tronomy
+https://tekkenmods.com/guide/5/tekken-7-general-information
+
+{Embed}
+https://tekkenmods.com/guide/5/tekken-7-general-information
+Tekken 7 – General Information
+This post contains a brief overview of file prefixes, file name dictionary and character file name initials.
+https://images-ext-1.discordapp.net/external/98WTTt4lON9S6uqUgX-h6ROI2_917wFT8G5Pq7FmvHg/https/tekkenmods.com/user-content/18/posts/5/thumbnails/0139f8b467275eea-960x540.jpg
+
+
+[3/24/2021 11:36 AM] a5tronomy
+https://tekkenmods.com/guide/6/tekken-7-modding-tools
+
+{Embed}
+https://tekkenmods.com/guide/6/tekken-7-modding-tools
+Tekken 7 – Modding Tools
+This post contains useful modding tools that will aid in modding Tekken 7.
+https://images-ext-1.discordapp.net/external/NAG1O6jMetnKh63Bo0ZtUDIl_vp4iza_kXfdoAoaVDE/https/tekkenmods.com/user-content/18/posts/6/thumbnails/10a2e74c6845c6e4-960x540.jpg
+
+
+[3/24/2021 11:37 AM] a5tronomy
+https://tekkenmods.com/guide/8/tekken-stage-modding-part-1
+
+{Embed}
+https://tekkenmods.com/guide/8/tekken-stage-modding-part-1
+Tekken Stage Modding Part 1
+Tekken Stage Modding Part 1 - An intro to modding stages in Tekken 7
+https://images-ext-1.discordapp.net/external/i5t_qUc93ILq7yi7oBZqpVhDxNR9jTBYzdGnaJVVbVw/https/tekkenmods.com/user-content/13/posts/8/thumbnails/aea35719fd911994-640x360.jpg
+
+
+[3/24/2021 11:37 AM] a5tronomy
+https://tekkenmods.com/guide/9/tekken-stage-modding-part-2
+
+{Embed}
+https://tekkenmods.com/guide/9/tekken-stage-modding-part-2
+Tekken Stage Modding Part 2
+Additional tips on how to push your stage modding up a notch.
+https://images-ext-1.discordapp.net/external/6bDP9rWAYr0VPVJUmvgjwgw3IU_o3DWn1pjUwM9woNQ/https/tekkenmods.com/user-content/13/posts/9/thumbnails/0d5b600857310fd8-640x360.jpg
+
+
+[3/24/2021 11:37 AM] a5tronomy
+https://tekkenmods.com/guide/10/how-to-install-mods-for-tekken-7
+
+{Embed}
+https://tekkenmods.com/guide/10/how-to-install-mods-for-tekken-7
+How to Install Mods for Tekken 7
+Installing mods for TEKKEN 7 is a very simple process.
+https://images-ext-1.discordapp.net/external/sFCTLo3TzPTbDeaqivofWH9mFL45uM-HHFVJebXKLhc/https/tekkenmods.com/user-content/1/posts/10/thumbnails/ecf3c546e5d5f91b-960x540.jpg
+
+
+[3/24/2021 11:37 AM] a5tronomy
+https://tekkenmods.com/guide/11/tekken-7-stage-modding-basic
+
+{Embed}
+https://tekkenmods.com/guide/11/tekken-7-stage-modding-basic
+Tekken 7 Stage Modding (Basic)
+Stage modding consists of changing and editing files that TEKKEN 7 loads. This guide will cover basic stage modding.
+https://images-ext-1.discordapp.net/external/1LFcA_O5G6j93jQ1qS4zV1nhAa9FxPrjVeCswpvCwIo/https/tekkenmods.com/user-content/1/posts/11/thumbnails/afe06ca23053cfa1-800x450.jpg
+
+{Reactions}
+🫡
+
+[3/26/2021 11:50 AM] dennisstanistan
+https://tekkenmods.com/guide/21/beginner-modding-tutorial-part-1-unpacking-and-simple-swap
+
+{Embed}
+https://tekkenmods.com/guide/21/beginner-modding-tutorial-part-1-unpacking-and-simple-swap
+Beginner Modding Tutorial | Part 1 - Unpacking and Simple Swap
+Tutorial on how to unpack game files for modding purpose and how to do a simple swap mod.
+https://images-ext-1.discordapp.net/external/6iupDC3RtEkjk79WQ53zbY23lHbeC_-nO-b2RgnH9GM/https/tekkenmods.com/user-content/14/posts/21/thumbnails/a9a47abbd22c5cbe-335x251.jpg
+
+{Reactions}
+Dorime (2) HaradaNice (2) atpGasm (2)
+
+[3/27/2021 11:08 AM] dennisstanistan
+https://tekkenmods.com/guide/22/beginner-modding-tutorial-part-2-understanding-file-structure-asset-checking
+
+{Embed}
+https://tekkenmods.com/guide/22/beginner-modding-tutorial-part-2-understanding-file-structure-asset-checking
+Beginner Modding Tutorial | Part 2 - Understanding File Structure &...
+Tutorial on checking and understanding assets in Tekken7.
+https://images-ext-1.discordapp.net/external/zMFtvZBuqC_ubqFvqToVZyOXN1yu0Z4JbGAKiwouXkw/https/tekkenmods.com/user-content/14/posts/22/thumbnails/05898d36b251ecd9-419x459.jpg
+
+{Reactions}
+Dorime (4) HaradaNice (3) SeemsGood (3)
+
+[3/28/2021 5:42 AM] dennisstanistan
+https://tekkenmods.com/guide/23/beginner-modding-tutorial-part-3-advanced-swap
+
+{Embed}
+https://tekkenmods.com/guide/23/beginner-modding-tutorial-part-3-advanced-swap
+Beginner Modding Tutorial | Part 3 - Advanced Swap
+How to update your mod with correct material and not affect other meshes.
+https://images-ext-1.discordapp.net/external/2eR6qwS-z9XOzHQj2tnombYCTe87bDrYpa84-G9JZWY/https/tekkenmods.com/user-content/14/posts/23/thumbnails/bc6a6ff1b733e3fc-455x288.jpg
+
+
+[4/4/2021 2:30 PM] dennisstanistan
+https://tekkenmods.com/guide/24/beginner-modding-tutorial-part-4-mesh-editing
+
+{Reactions}
+WetNut (5) SeemsGood (4) ⭐ (2)
+
+[4/27/2021 4:06 AM] Deleted User
+Face mod tutorial
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/836558833195024444/Face_3.pdf?ex=69bc8160&is=69bb2fe0&hm=82234d7ad7166b2ffdb06ecf610950cd932129dfb0e1f5cc71b42ef0c1b40ed4&
+
+{Reactions}
+Dorime (6) 🔍 (3) 👀
+
+[4/28/2021 7:52 AM] cddtreborn
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/836978253902250045/3DS_to_Blender_Workflow_to_Correct_Bone_Orientation.pdf?ex=69bcb67e&is=69bb64fe&hm=82cabc25cdd3345d021b184670f93c3b959a1df1fdfdc3d5f1de862db0679e80&
+
+{Reactions}
+SeemsGood (4)
+
+[5/4/2021 2:25 PM] thei3arracuda
+https://tekkenmods.com/guide/26/custom-lifebar-tutorial
+
+{Embed}
+https://tekkenmods.com/guide/26/custom-lifebar-tutorial
+Custom Lifebar Tutorial
+This guide explains how to find the texture files for the Tekken 7 lifebars, edit them, and reimport your new ones into the game.
+https://images-ext-1.discordapp.net/external/2Mxh1-vMzR_FAH-932V07MgdGPGA2VIYVb_TKGWVIYA/https/tekkenmods.com/user-content/5/posts/26/thumbnails/6e0fbcb5b150481f-960x540.jpg
+
+{Reactions}
+blobpopcorn (4) Dorime (4) Kappa (3) 🇨 (3) 🇺 (2) 🇩 (3) 🇦 (2) gday (3) HaradaNice (2) ❤️
+
+[5/5/2021 2:51 PM] cddtreborn
+Here's a link to my github version in-case you don't want to download it. https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/blob/master/Unreal_Engine_ColorNodes_Breakdown_v1.pdf
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/839620267659886682/Unreal_Engine_ColorNodes_Breakdown_v1.pdf?ex=69bc6fcf&is=69bb1e4f&hm=3ea1e8f77d50191969eb809a99936852045c0b2ecff59afa6973d16219d33cd4&
+
+{Embed}
+https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/blob/master/Unreal_Engine_ColorNodes_Breakdown_v1.pdf
+CDDTreborn/Tekken7_PC-Modding-Guides
+Various collections of information i've collected regarding modding Tekken 7 PC - CDDTreborn/Tekken7_PC-Modding-Guides
+https://images-ext-1.discordapp.net/external/kXA2mEV09ZlWclLkI4AI6ixCJBU1rjR-Pu3sTJ7A1GU/https/opengraph.githubassets.com/9af42c3fec72ffc7db9f1d1fd9b31b525c77ea83c932b00767989bae6f3debdc/CDDTreborn/Tekken7_PC-Modding-Guides
+
+{Reactions}
+💯 (6) Dorime (3)
+
+[5/6/2021 11:52 AM] cddtreborn
+https://youtu.be/OgxlK0wvP5M
+
+{Embed}
+CDDT
+https://www.youtube.com/watch?v=OgxlK0wvP5M
+Tekken7 Modding: Assigning a Material In Blender
+https://images-ext-1.discordapp.net/external/fMEI9qdLjlfUlcMRVKnJxVlEBBAJux2pOLF3T2n_Ukk/https/i.ytimg.com/vi/OgxlK0wvP5M/maxresdefault.jpg
+
+{Reactions}
+gday (5) 🍴 (4) this (4) 👏 (4) 👍 (4)
+
+[5/8/2021 10:25 AM] thei3arracuda
+https://tekkenmods.com/guide/27/custom-item-thumbnail
+
+{Embed}
+https://tekkenmods.com/guide/27/custom-item-thumbnail
+Custom Item Thumbnail Tutorial
+This guide explains how you can make it so your mod has custom item thumbnails in game.
+https://images-ext-1.discordapp.net/external/vBqKz04bAeP8rQ6--RxD0g7eUZF705ZG738nd-fROEA/https/tekkenmods.com/user-content/5/posts/27/thumbnails/249fa1dc70ebae74-960x540.jpg
+
+{Reactions}
+👍 (8) ✨ 👌
+
+[5/19/2021 7:41 PM] cddtreborn
+https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/blob/master/Updating%20Custom%20UE4.pdf NOTE: You may need to re-install the updated .dll once complete to cook textures.
+
+{Embed}
+https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/blob/master/Updating%20Custom%20UE4.pdf
+CDDTreborn/Tekken7_PC-Modding-Guides
+Various collections of information i've collected regarding modding Tekken 7 PC - CDDTreborn/Tekken7_PC-Modding-Guides
+https://images-ext-1.discordapp.net/external/MRyfzpg1xcHxPAXevM4tXVM6X-nk7w3sVzGxUk9y-Xo/https/opengraph.githubassets.com/d26dfead7cce3e1c874653f2fb1e85d7eba2bee89701f4545260bb5700812ef0/CDDTreborn/Tekken7_PC-Modding-Guides
+
+{Reactions}
+atpGasm (4) gday (4)
+
+[6/4/2021 4:22 AM] cddtreborn
+https://youtu.be/oyyIs2s_WHg Tekken 7 Modding Blender to UE4 Materials Workflow (may need updated)
+
+{Embed}
+CDDT
+https://www.youtube.com/watch?v=oyyIs2s_WHg
+Tekken 7 Modding - Blender to UE4 Materials Workflow
+A demonstrations and some explanation on how to set up materials in Blender and the Unreal Engine for use in Tekken 7 mods.
+https://images-ext-1.discordapp.net/external/TyGYjo1loOULINb-s6N6GYFqMhpZh6Q8lOzeZp_uFDI/https/i.ytimg.com/vi/oyyIs2s_WHg/sddefault.jpg
+
+{Reactions}
+👍 (8) 👀
+
+[6/30/2021 8:57 PM] cddtreborn
+Change Hit Effect Tutorial: Simple Tutorial showing the process of how to navigate and find the parts of a hit effect item to make changes. Also included how to mod using either the Tekken 7 Texture Editor and Custom UE4
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/860006079085412372/CHANGE_HIT_EFFECT_Korean_Hit_Effect.pdf?ex=69bcc593&is=69bb7413&hm=d52de7a5987935e592dbbae717a399fc72d431abeb4e5764cb9181215c9705a7&
+
+{Reactions}
+gday (4)
+
+[7/26/2021 12:42 PM] cddtreborn
+https://www.youtube.com/watch?v=H33xaRlY864
+
+{Embed}
+CDDT
+https://www.youtube.com/watch?v=H33xaRlY864
+Tekken 7 Modding Demonstration - Character Set Swap
+You need UassetRenamer, the .uasset files (use umodel to extract from game), and Tekken 7 Ninja Tool.
+https://images-ext-1.discordapp.net/external/XrXaDSHxGgluaRZb-m1QE-v0AzsSHLZBniyOPXsJgwQ/https/i.ytimg.com/vi/H33xaRlY864/maxresdefault.jpg
+
+{Reactions}
+🇼 (5)
+
+[8/2/2021 10:33 AM] cddtreborn
+https://www.deviantart.com/xcurtainx/journal/Blender-Guide-Rigging-Weight-Painting-785437846 Weight Painting fundamentals
+
+
+[8/2/2021 10:34 AM] cddtreborn
+This isn't my tutorial but I wish i would have found it earlier... note: 2.9 and 3.0 have stuff in different places but the fundamentals remain
+
+{Reactions}
+👍 (2)
+
+[8/17/2021 2:04 PM] cddtreborn
+If you're new to blender watch this...and keep it reference.  https://youtu.be/JMBMHSca_j0 Blender Tips and Tricks
+
+{Embed}
+CG Boost
+https://www.youtube.com/watch?v=JMBMHSca_j0
+100+ Tips to Boost Modeling in Blender
+In this video, Zach shares over 100 modeling related tips for Blender.  Below you can find a list with all tips and the according timestamps.
+
+PROJECT FILES
+Sign up to our free CG Boost Resource Bundle (email required): https://academy.cgboost.com/p/resources
+✔️ Project files for this and other tutorials
+✔️ Blender 2.8 Beginner Course
+✔️ Blender...
+https://images-ext-1.discordapp.net/external/99kjl0XZeBN5y89Jx9jxXlfQFegdYgiK4_ouPnmFOGY/https/i.ytimg.com/vi/JMBMHSca_j0/maxresdefault.jpg
+
+{Reactions}
+👍
+
+[8/19/2021 7:27 AM] patima.exe
+https://tekkenmods.com/guide/30/textures-for-tekken7-modding
+
+{Embed}
+https://tekkenmods.com/guide/30/textures-for-tekken7-modding
+Textures for Tekken 7 Modding
+How to create textures for TEKKEN 7, a little demonstration of how to create textures. 
+If you don't know how to use blender then this guide is not for you, please gain more information about blender texturing.
+https://images-ext-1.discordapp.net/external/hyDv4UTZZRFyMGCzg2AGtl5cWGgBjjFC0YSvnyJgbDw/https/tekkenmods.com/user-content/3816/posts/30/thumbnails/81ea88480654c91f-578x550.jpg
+
+{Reactions}
+👍 (3) 👀
+
+[8/19/2021 12:02 PM] cddtreborn
+https://youtu.be/yR83BQr9hTY
+
+{Embed}
+CDDT
+https://www.youtube.com/watch?v=yR83BQr9hTY
+Tekken 7 Mod Guide: Character Select Name Mod
+Support the stream: https://streamlabs.com/cddtreborn
+https://images-ext-1.discordapp.net/external/9Qi2wL_WJ2o-CkwzLDLS6TmMO_lsQEVVelsyBA_ecXw/https/i.ytimg.com/vi/yR83BQr9hTY/maxresdefault_live.jpg
+
+
+[8/19/2021 10:45 PM] cddtreborn
+https://youtu.be/nCJwfFiDWMM
+
+{Embed}
+CDDT
+https://www.youtube.com/watch?v=nCJwfFiDWMM
+Tekken 7 Mod: Custom Mesh to Tekken 7 Simple
+Support the stream: https://streamlabs.com/cddtreborn
+https://images-ext-1.discordapp.net/external/9oEbGop_NKrFgXkkRwNAT9GZLWBVl8jZorXJs-yFkxo/https/i.ytimg.com/vi/nCJwfFiDWMM/maxresdefault.jpg
+
+{Reactions}
+👍 atpGasm
+
+[8/28/2021 9:42 AM] cddtreborn
+https://youtu.be/c04UGXNgJPY Tekken 7 Mod Custom Flag Designs
+
+{Embed}
+CDDT
+https://www.youtube.com/watch?v=c04UGXNgJPY
+Tekken 7 Mod Custom Flag Designs
+Support the stream: https://streamlabs.com/cddtreborn
+https://images-ext-1.discordapp.net/external/9LH0W7FWNOSOrXUIspiCV_UultuxclZekUMc2nOLaZA/https/i.ytimg.com/vi/c04UGXNgJPY/maxresdefault.jpg
+
+
+[10/10/2021 11:47 AM] javiertheone
+https://www.youtube.com/watch?v=3g6i_X1LPCM
+
+{Embed}
+JavierTheOne
+https://www.youtube.com/watch?v=3g6i_X1LPCM
+Tekken 7 music mod tutorial
+Welcome to my second tutorial on how to make a music mod for Tekken 7.
+
+Remember that if you have any doubt please post it in comments.
+
+-Audacity: https://www.audacityteam.org/
+
+-Wwise: https://www.audiokinetic.com/download/
+
+-Jukebox Tool: https://tekkenmods.com/mod/595/tekken-7-jukebox-tool-v1-9-0-season-4-compatible
+https://images-ext-1.discordapp.net/external/cfM4mDVHn0yUhg-TqFdnEI8Lh9E7h4SQLVD2oKyn_TU/https/i.ytimg.com/vi/3g6i_X1LPCM/maxresdefault.jpg
+
+{Reactions}
+🙌 (3)
+
+[10/15/2021 7:21 PM] cddtreborn
+https://youtu.be/YMf7qsAXx60 T7 Modding with UassetRenamer
+
+{Embed}
+CDDTReborn Mods
+https://www.youtube.com/watch?v=YMf7qsAXx60
+T7 Modding UassetRenamer
+This video assumes some basic understanding of modding and tekken 7 game files. I go over the following with uassetrenamer... Basic Swap, Filepath Swaps, Isolating Assets, Breaking FilePaths, Setting up a CS (Custom Set/Preset) file, swapping and keeping colorable options.
+https://images-ext-1.discordapp.net/external/a0oQPorc09HoaBOuewwnmpL53Cbd_v0n7Ctyw_SmfAQ/https/i.ytimg.com/vi/YMf7qsAXx60/maxresdefault.jpg
+
+
+[11/6/2021 6:20 PM] cddtreborn (pinned)
+How to fix neck gaps in custom models
+1. Click on SK go into pose mode
+2. Select the three neck bones and move them up...a box appears in lower left...make sure x and y are 0 and z is 1.
+3. Go back to object mode...click on mesh...go to modifiers and apply the armature.
+3a. Armature can be applied by 1. hovering over modifier then hit ctrl a, 2. clicking on triangle next to armature and select apply, or 3. Cin object mode click on object...then go to object menu > convert to > Mesh
+4. Once applied click on sk go into pose mode. Right click to open menu and select clear all transforms (bottom option).
+5. Go back to object mode select mesh and parent with armature deform.
+Done.
+
+{Reactions}
+👍 (5)
+
+[11/7/2021 1:41 AM] dennisstanistan
+https://dennisstanistan.com/blog/407/using-unreal-engine-4-to-mod-tekken-7/
+https://dennisstanistan.com/blog/491/importing-custom-meshes-to-tekken-7-using-blender/
+
+{Embed}
+https://dennisstanistan.com/blog/407/using-unreal-engine-4-to-mod-tekken-7/
+Using Unreal Engine 4 to Mod Tekken 7
+This tutorial is the bible of modding Tekken 7 using Unreal Engine 4. Modding Tekken 7 with Unreal Engine 4 compared to other games is different as Tekken 7 uses a custom UE4 build with custom feat
+https://images-ext-1.discordapp.net/external/B1mMg6RBJ-mdKiyq_1y2xDSRRWi9UtOu3onJIeHB4uI/https/dennisstanistan.com/blog/wp-content/uploads/2020/11/UE4Editor_N2txHB8lRf.png
+
+{Embed}
+https://dennisstanistan.com/blog/491/importing-custom-meshes-to-tekken-7-using-blender/
+Importing Custom Meshes to Tekken 7 using Blender
+This is more of a guideline than a tutorial for importing custom meshes into Tekken 7 using Unreal Engine 4 and Tekken 7. I assume you are somewhat experienced with blender, that you know about weigh
+https://images-ext-1.discordapp.net/external/otgfX6hr67n-VqMe7QkG3jbR41aeqvXRBnBKkt8t-VQ/https/dennisstanistan.com/blog/wp-content/uploads/2020/11/thumbnail-blender.jpg
+
+{Reactions}
+👍 (6) 10outof10 this
+
+[11/11/2021 4:24 PM] dennisstanistan
+https://www.youtube.com/watch?v=vfO-kC8-PxA
+
+{Embed}
+Ludenous
+https://www.youtube.com/watch?v=vfO-kC8-PxA
+Walkthrough: Importing Custom Meshes into Tekken 7 with Blender
+--DISCLAIMERs
+*This is my approach to mod Tekken but that doesn't mean that it's the only one
+*Folks at the modding discord recommend importing the original meshes over their XPS counterparts
+
+--Dennis blog main page: https://dennisstanistan.com/blog/
+
+--Additional Download links (other than the ones in the blog):
+*Texture editor link: https://d...
+https://images-ext-1.discordapp.net/external/e0k-YjfRdOcxxLbOZ7QBQTm-GRdd43mcXbLW_89rZd4/https/i.ytimg.com/vi/vfO-kC8-PxA/maxresdefault.jpg
+
+{Reactions}
+gday (7)
+
+[11/15/2021 8:05 AM] dennisstanistan
+https://dennisstanistan.com/blog/900/how-to-read/
+
+{Embed}
+https://dennisstanistan.com/blog/900/how-to-read/
+How to Read
+This short article/guide is for people who don't read. I will go through the basics of reading and shed some light on a group of people who I like to call "Voluntary Illiterates" (Vol-Illterates).
+https://images-ext-1.discordapp.net/external/CKobAWa0YuIwAQb1Rq2SHzZF2SpbGPBWkl2wXbK1ZCs/https/dennisstanistan.com/blog/wp-content/uploads/2021/11/reading-book-in-the-woods256360.jpg
+
+{Reactions}
+pepeyikesbro (4) monkahmm (4) Dorime (4) 👍 (4) 💯 (3) this (8) kek (16) Shocked (2) pepeehm (3)
+
+[12/8/2021 10:36 PM] patima.exe
+https://tekkenmods.com/guide/31/file-type-and-hierarchy
+
+{Embed}
+https://tekkenmods.com/guide/31/file-type-and-hierarchy
+File type and hierarchy
+A guide on File type and hierarchy for Tekken7 modding (for beginners).
+Created with help from the Modding Zaibatsu discord server.
+https://images-ext-1.discordapp.net/external/H3wJcdsF6Li1pZSmdF0TJiv7A5atNcQC5WaVlBuu4bo/https/tekkenmods.com/user-content/3816/posts/31/thumbnails/3aed9b2b1b8f8659-681x271.jpg
+
+{Reactions}
+❤️
+
+[1/3/2022 5:53 AM] a5tronomy
+https://tekkenmods.com/guide/34/tekken-6-tag-tournament-2-normal-map-conversion
+
+{Embed}
+https://tekkenmods.com/guide/34/tekken-6-tag-tournament-2-normal-map-conversion
+Tekken 6 / Tag Tournament 2 Normal Map Conversion
+This guide will lead you through the process of converting Tekken 6's or Tag Tournament 2's normal maps for usage in Tekken 7 or other modern games.
+https://images-ext-1.discordapp.net/external/iiApRb1U_y9xFSBPI72T_1zi0SXQEVTtunRW05VxK64/https/tekkenmods.com/user-content/3/posts/34/thumbnails/5aabde8c8b90d690-512x256.jpg
+
+{Reactions}
+atpGasm (3) Dorime (5) 10outof10 (2)
+
+[1/10/2022 5:11 PM] cddtreborn
+Guide and script to make using Mixamo Rigged models for Tekken 7.
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/930267552851050536/Bone_Renamer_Script_to_Change_Bone_Names_from_Mixamo_Rigged_Models_to_Tekken_7_Friendly_Full_Guide.txt?ex=69bc9eac&is=69bb4d2c&hm=6ec02c17fd270ec1f391e6f67b20f73a715d1110823844d1811706b73d01bcca&
+
+{Reactions}
+🙏 (2)
+
+[1/12/2022 9:25 AM] cddtreborn
+For anybody who wants easy to digest very helpful blender tips thus channel is amazing https://youtube.com/c/BlenderSecrets
+
+{Embed}
+https://youtube.com/c/BlenderSecrets
+Blender Secrets
+Daily Blender Tips, check out www.blendersecrets.org for more
+https://images-ext-1.discordapp.net/external/ntSdBuwBPrsHqmEUiqkF7CSI2ODH6MzDHv1tqzFF6fg/https/yt3.ggpht.com/ytc/AKedOLRIj39SA8W4KBlchMFetohf7EHqIG333HEZ1YOMeA%3Ds900-c-k-c0x00ffffff-no-rj
+
+{Reactions}
+✨ (4) 👌 (4) PepeExcited (3) 👍 (2)
+
+[1/24/2022 11:32 AM] a5tronomy
+https://tekkenmods.com/guide/37/importing-static-meshes
+
+{Embed}
+https://tekkenmods.com/guide/37/importing-static-meshes
+Importing Static Meshes
+This guide will lead you through the process of importing static meshes correctly according to the official UE4 documents.
+https://images-ext-1.discordapp.net/external/VBQqajioPgJdaViZ0Wcl0AYK_6zCpBaTFkANRs4kVfo/https/tekkenmods.com/user-content/3/posts/37/thumbnails/3dcb5d905520c54b-960x540.jpg
+
+{Reactions}
+atpGasm (3) letitburn
+
+[1/28/2022 3:53 PM] a5tronomy
+https://tekkenmods.com/guide/38/referencing-tekken-7-stage-assets-for-ue4
+
+{Embed}
+https://tekkenmods.com/guide/38/referencing-tekken-7-stage-assets-for-ue4
+Referencing TEKKEN 7 Stage Assets for UE4
+This tutorial will teach you how to reference already existing stages asset from Tekken 7 to be used in the custom UE4 build to create custom stages.
+https://images-ext-1.discordapp.net/external/28Uix5UnBNtL7yMscZCu32LNq8PoU8mclt1peMSSCDs/https/tekkenmods.com/user-content/26/posts/38/thumbnails/750ebce89311149a-699x483.jpg
+
+
+[2/3/2022 8:33 AM] alik3112
+**Moveset Editor Tutorial: How to create new input sequences**
+Re-wrote a few portions to make the guide simpler & easier.
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/938834598748651530/TEKKEN_Moveset_Editor_Tutorial_-_Input_Sequences_v2.pdf?ex=69bcce1b&is=69bb7c9b&hm=f97d533638fbd4a80829756bd1ed79fcb7db2d887ec449c9276e8698b03b27d6&
+
+{Reactions}
+✨ (2) atpGasm (2) ❤️ (3) 🙏 (2) gday
+
+[2/12/2022 2:38 AM] patima.exe
+Preparing models for Tekken7 mods (rigging ready models) **Updated**
+https://tekkenmods.com/guide/40/preparing-models-for-tekken7-mods
+
+{Embed}
+https://tekkenmods.com/guide/40/preparing-models-for-tekken7-mods
+Preparing Models for Tekken7 mods
+A short guide on rigging a non-Tekken7 model by renaming the vertex groups in Blender. This guide can apply to full-body meshes as well.
+https://images-ext-1.discordapp.net/external/H1xW0fjQ8X2OLl25ojMCxwRJPuAiJmgfP3UawzX7vvY/https/tekkenmods.com/user-content/3816/posts/40/thumbnails/82a86a0563cd5481-626x352.jpg
+
+{Reactions}
+SeemsGood (2) HaradaNice (4) 10outof10 (2) ❤️ (2)
+
+[2/13/2022 4:03 PM] sonny4546
+Opening Tekken assets using Fmodel
+
+https://tekkenmods.com/guide/41/how-to-open-and-view-uasset-tekken-files-using-fmodel
+
+{Embed}
+https://tekkenmods.com/guide/41/how-to-open-and-view-uasset-tekken-files-using-fmodel
+How to open and view uasset Tekken files using Fmodel.
+Viewing and understanding uasset files using hex editor gives a headache. This tutorial shows how to view uasset files on Fmodel and view them. AFAIK, Fmodel can read data on most of the assets.
+https://images-ext-1.discordapp.net/external/uR6AlRqkf_x3VU3ZHK-BEKyRvSoQx7roCKBTvSnLX9A/https/tekkenmods.com/user-content/40/posts/41/thumbnails/69a8a7f0d144c848-720x434.jpg
+
+{Reactions}
+✨ yeaaaBoi Dorime atpGasm
+
+[2/15/2022 2:41 AM] sonny4546
+Updated version of my old tutorial, Not much is changed I just added extra steps and stuff at the end.
+
+https://tekkenmods.com/guide/42/fix-bone-roll-issue-without-3ds-max-for-rigging-updated
+
+{Embed}
+https://tekkenmods.com/guide/42/fix-bone-roll-issue-without-3ds-max-for-rigging-updated
+Fix Bone Roll issue without 3ds max for rigging (Updated)
+This tutorial shows how to fix bone roll issue when doing face rigging. I will also show how to replace the old armature with the new one after doing this tutorial. Thanks to Ressen_XiaoPai#2599 for providing what programs to use.
+https://images-ext-1.discordapp.net/external/fMJIyGFw_dFR214DFrCsfMzuioZOff6pdO4m0m6I1Mg/https/tekkenmods.com/user-content/40/posts/42/thumbnails/7f61998579000d06-720x430.jpg
+
+{Reactions}
+Dorime (2) 👑 (2)
+
+[2/21/2022 8:49 PM] patima.exe
+https://tekkenmods.com/guide/43/tekken7-modding-issues-and-possible-solutions
+
+{Embed}
+https://tekkenmods.com/guide/43/tekken7-modding-issues-and-possible-solutions
+Tekken7 modding issues and possible solutions
+A collection of modding issues with possible solutions , character modding edition.
+Created with help from the Modding Zaibatsu Discord
+https://images-ext-1.discordapp.net/external/HLev7kC9mvXZznIt6ZLOR7MgGoyNIQgv6XI-a8zT0D4/https/tekkenmods.com/user-content/3816/posts/43/thumbnails/5d2e1c0f7cb1f29d-960x540.jpg
+
+{Reactions}
+this (11) 👍
+
+[3/2/2022 4:27 PM] leakegg
+I updated the guide to **referencing in-game static meshes** for stage modding.   
+https://tekkenmods.com/guide/38/referencing-tekken-7-static-meshes-for-stage-modding
+
+{Embed}
+https://tekkenmods.com/guide/38/referencing-tekken-7-static-meshes-for-stage-modding
+Referencing TEKKEN 7 Static Meshes for Stage Modding
+This tutorial will teach you how to reference already existing stages asset from Tekken 7 to be used in the custom UE4 build to create custom stages.
+https://images-ext-1.discordapp.net/external/28Uix5UnBNtL7yMscZCu32LNq8PoU8mclt1peMSSCDs/https/tekkenmods.com/user-content/26/posts/38/thumbnails/750ebce89311149a-699x483.jpg
+
+{Reactions}
+this
+
+[3/10/2022 10:19 AM] cddtreborn
+Simple Swapping Video Demo with Resources https://www.twitch.tv/videos/1421392190
+
+{Embed}
+https://www.twitch.tv/videos/1421392190
+Highlight: T7 Modding: Simple Swap - cddtreborn on Twitch
+cddtreborn went live on Twitch. Catch up on their Tekken 7 VOD now.
+https://images-ext-1.discordapp.net/external/fiqiXjq8IWIVEOfMiFzrxrFgPczwVunKHn4l7BNX2X4/https/static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/3419b55fbfc0cbca2c4e_cddtreborn_57255638369_6849965927/thumb/thumb1421392190-640x360.jpg
+
+{Reactions}
+👌 (3) ✨ (3) gday (2) 👍
+
+[3/21/2022 4:56 AM] cddtreborn
+Hair righinv from creation yo bones to physics. https://www.twitch.tv/cddtreborn/v/1273496483?sr=a&t=0s
+
+{Embed}
+https://www.twitch.tv/cddtreborn/v/1273496483?sr=a&t=0s
+Hair Modding Start to Finish - cddtreborn on Twitch
+cddtreborn went live on Twitch. Catch up on their Tekken 7 VOD now.
+https://images-ext-1.discordapp.net/external/sHG28C-RjPvKbIZYADMa4RKT6COLuhVd9jYt-j0QBVs/https/static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/3e83a42b2e6b84b00ac0_cddtreborn_27235726187_7342850149/thumb/thumb1273496483-640x360.jpg
+
+{Reactions}
+great (3)
+
+[3/22/2022 9:37 AM] leakegg
+Now leave me alone and start making stages.
+https://tekkenmods.com/guide/44/importing-custom-meshes-in-tekken-7-for-stage-modding
+
+{Embed}
+https://tekkenmods.com/guide/44/importing-custom-meshes-in-tekken-7-for-stage-modding
+Importing Custom Meshes in TEKKEN 7 for Stage Modding
+This tutorial will essentially teach you how to import custom 3d assets (from anywhere) to be used in the UE4 to build custom stages.
+https://images-ext-1.discordapp.net/external/p6emos6ImPPvtgHjJs-BE0JeFCzZ7eIhkfueeGF5UFg/https/tekkenmods.com/user-content/26/posts/44/thumbnails/81e732354f52b186-689x501.jpg
+
+{Reactions}
+gday (5) great (3) 🔥 (2) EyeBrowBro (4)
+
+[3/28/2022 9:46 AM] a5tronomy
+https://tekkenmods.com/guide/45/encryption-of-usm-files
+
+{Embed}
+https://tekkenmods.com/guide/45/encryption-of-usm-files
+Encryption Of USM Files
+This guide will lead you through the process of encrypting (custom) USM files.
+https://images-ext-1.discordapp.net/external/FYh-p0a7CRNTISLfpG0WnBPA4FnH3x9JEna4xBa9UDM/https/tekkenmods.com/user-content/3/posts/45/thumbnails/a1e51d9109110d7f-960x540.jpg
+
+{Reactions}
+PepeExcited (3) Dorime (2) ✨ (2) pepeLaughing (2) ❤️ (2) PagChomp (2) yeaaaBoi (3) pepeD (3) 👌 (2) CuteDoggo (2) HaradaNice (2)
+
+[3/28/2022 10:22 AM] a5tronomy
+https://tekkenmods.com/guide/46/creating-custom-usm-files
+
+{Embed}
+https://tekkenmods.com/guide/46/creating-custom-usm-files
+Creating Custom USM files
+This guide will lead you through the process of creating custom USM files.
+https://images-ext-1.discordapp.net/external/tCByNkDkLZzSB2cLWTj1A6uEwSBgJ-hN5mgZRodO6Ec/https/tekkenmods.com/user-content/3/posts/46/thumbnails/0ae92f527fe8a1d0-960x540.jpg
+
+{Reactions}
+PepeExcited (3) pepeLaughing (3) 👀 (4) wow (3) pepega_dancing (3) TriDance (3) AlastorSuperEvil (2) ✨ (2) smileleo (2)
+
+[4/5/2022 3:25 PM] cddtreborn
+CCI coloring breakdown. This shows you how to find out what MI slots are colorable, find their relation to the color slots, and stop guessing https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/blob/master/The_Secrets_Of_Coloring_TK7.pdf
+
+{Embed}
+https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/blob/master/The_Secrets_Of_Coloring_TK7.pdf
+Tekken7_PC-Modding-Guides/The_Secrets_Of_Coloring_TK7.pdf at master...
+Various collections of information i've collected regarding modding Tekken 7 PC - Tekken7_PC-Modding-Guides/The_Secrets_Of_Coloring_TK7.pdf at master · CDDTreborn/Tekken7_PC-Modding-Guides
+https://images-ext-1.discordapp.net/external/NxRLker_V_JkYjAfLQmbtGH-c28nqSyrFHgQJwIoxiU/https/opengraph.githubassets.com/0e8b20ed0883690cb7b9d608067d4e8aa3d7ff278673e2ecd74ebacce9d04bf8/CDDTreborn/Tekken7_PC-Modding-Guides
+
+{Reactions}
+gday (5)
+
+[4/22/2022 6:41 AM] cddtreborn
+This script allows you to change the blend mode of a material in blender with one button.
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/967057608752107560/Change_Blend_Mode_All_Selected.7z?ex=69bca5d4&is=69bb5454&hm=b800bf388906038bf76da68d9df4dcc71a3be9226a6fc8b1e5e46678aec2ee53&
+
+{Reactions}
+👍 🙏 (2) yescat (3)
+
+[5/12/2022 3:47 PM] cddtreborn
+hOW TO REMOVE UNUSED VERTEX GROUPS WITHOUT AN ADD-ON (BLENDER)
+
+You may first wish to make sure these vertex groups aren't being used for something else such as particles, shape keys, modifiers, etc. Vertex groups are used for a lot of different things besides just bone weights. But assuming you still want to remove these groups, it can be done like this:
+
+Make sure all the bones of the armature are visible. With the armature selected, go to the Object Data Properties tab of the properties panel, and make sure all the Layers with bones in them are visible (the ones with a dot have bones). Shift + click to select multiple layers. Selecting Bone Layers
+
+Enter weight paint mode. From object mode, first select the armature, then select the mesh by Shift + clicking on it. Press Ctrl + Tab and select Weight Paint
+
+Select all the bones by pressing Ctrl + A
+
+Lock the selected groups from the menu at the top of the viewport. Weights > Locks > Lock Only Selected Locking selected bone weights Or if you want to preserve some other vertex groups as well, use Lock Selected instead, and make sure all the groups you want to keep are locked.
+
+Delete the unselected groups. In the mesh's Object Data Properties, press the drop-down arrow on the right of the Vertex Groups section. Then select Delete All Unlocked Groups. Deleting unlocked Vertex Groups
+
+
+[5/14/2022 4:34 PM] zeerowiibu
+https://tekkenmods.com/guide/48/extracting-vanilla-tekken-5-assets-for-modding
+
+{Embed}
+https://tekkenmods.com/guide/48/extracting-vanilla-tekken-5-assets-for-modding
+Extracting Vanilla Tekken 5 Assets for modding
+This tutorial will show you how to extract assets from Tekken 5 and convert them to use for modding purpose.
+https://images-ext-1.discordapp.net/external/n_B6Q4NXcSf2aok135TkHYLv4e8hCo-ND4BCT4hxhRQ/https/tekkenmods.com/user-content/5972/posts/48/thumbnails/4193e217a0686261-785x360.jpg
+
+{Reactions}
+❤️ (2)
+
+[6/9/2022 1:58 PM] cddtreborn
+https://www.twitch.tv/videos/1499244030 In case you want to see how i rig hands from custom mesh with custom weights
+
+{Embed}
+https://www.twitch.tv/videos/1499244030
+Highlight: Rigging Hands to TK7 Armature Demo (short no chat) - cdd...
+cddtreborn went live on Twitch. Catch up on their Tekken 7 VOD now.
+https://images-ext-1.discordapp.net/external/SoNL5S26Zw-TjYEmqUAb6C8RvEWaQzDdl9kzWIH-MsM/https/static-cdn.jtvnw.net/cf_vods/d2nvs31859zcd8/c78f953bcf6c5c70dee9_cddtreborn_14856468603_6942285540/thumb/custom-3c1d20b8-04a9-4750-ad37-dc81de81e9f7-640x360.png
+
+{Reactions}
+this (3) Dorime
+
+[6/13/2022 12:08 AM] cddtreborn
+https://www.twitch.tv/videos/1502440000
+
+{Embed}
+https://www.twitch.tv/videos/1502440000
+Highlight: Full Mod Port Demonstration - cddtreborn on Twitch
+cddtreborn went live on Twitch. Catch up on their Tekken 7 VOD now.
+https://images-ext-1.discordapp.net/external/nYS3hdgKIjMacR6dEj4BPKNsZLBBaAdcNoYhMmuGcyU/https/static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/882de07400c97178568e_cddtreborn_60429563920_5701869025/thumb/thumb1502440000-640x360.jpg
+
+{Reactions}
+gday (3)
+
+[6/24/2022 2:07 PM] olcadan13
+https://tekkenmods.com/guide/54/the-modders-folder-custom-cci-and-preset-editing
+
+{Embed}
+https://tekkenmods.com/guide/54/the-modders-folder-custom-cci-and-preset-editing
+The Modders Folder, Custom CCI, and Preset Editing
+This guide will teach you how to finally stop replacing the bearded man's suit and knight helmet!!!
+https://images-ext-1.discordapp.net/external/ty-6QgVFvPpmcevd4_fK3X7gUJ9wNfeXVx9GH3Lf1TA/https/tekkenmods.com/user-content/14431/posts/54/thumbnails/7ce55f9541b01338-577x315.jpg
+
+{Reactions}
+this (6) Exactly (2) gday (2)
+
+[6/26/2022 7:42 AM] mrfletch
+First iteration of learning the moveset editor is written! This doc will only take you up to basic animation blending and does not cover hit conditions or extraprops yet. But it's intended for beginners.
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/990628173127483452/Learning_the_Moveset_Editor.pdf?ex=69bcb421&is=69bb62a1&hm=979437790d3edc9101678c81d391618358ac0c3b3be20a7a9677ecca66f13b3d&
+
+{Reactions}
+😯 (3) gday (5) 😮 (3)
+
+[7/19/2022 9:32 AM] cddtreborn
+https://www.youtube.com/watch?v=EIkm4N0D0xw&t=18s
+
+{Embed}
+CDDTReborn Mods
+https://www.youtube.com/watch?v=EIkm4N0D0xw&start=18
+Demo: Attaching Gun to Mixamo Animated Model
+Import mesh to blender. Size and scale the gun. Set Armature to Rest position. Place gun in hand area. Make sure gun is unparented from any existing object/armature and then parent with Armature Deform to the destination armature. Select armature then mesh and go into weight paint. Switch to xray mode to see better. In options section turn auto ...
+https://images-ext-1.discordapp.net/external/5-JL9GAxC7Jb6DAWS31uYLPcTXeiXCRR71KwtQpry10/https/i.ytimg.com/vi/EIkm4N0D0xw/maxresdefault.jpg
+
+
+[7/26/2022 3:51 AM] a5tronomy
+https://tekkenmods.com/guide/53/modding-tekken-7-gfx-swf-files-tutorial
+
+{Embed}
+https://tekkenmods.com/guide/53/modding-tekken-7-gfx-swf-files-tutorial
+Modding Tekken 7 GFX/SWF files Tutorial
+This will be a tutorial on how to modify Tekken 7's Flash files. It is separated to different methods of modifying it. This guide assumes you already know how to pak the files, Transparenting textures and know how to use the Hex editor.
+https://images-ext-1.discordapp.net/external/1CmQj8VchJMonii1i8C0rFA-NYUVlINNqPo7PJNFXe8/https/tekkenmods.com/user-content/40/posts/53/thumbnails/a3c63ea029ce4fed-720x430.jpg
+
+{Reactions}
+👀 (3) 👍 (2) SeemsGood (2) KappaClap (2) HaradaNice (2)
+
+[8/10/2022 11:17 AM] cddtreborn
+https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/wiki/STAGE-MODDING-IN-TEKKEN-7-(LEVEL-1)
+
+{Embed}
+https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/wiki/STAGE-MODDING-IN-TEKKEN-7-(LEVEL-1)
+STAGE MODDING IN TEKKEN 7 (LEVEL 1) · CDDTreborn/Tekken7_PC-Modding...
+Various collections of information i've collected regarding modding Tekken 7 PC - STAGE MODDING IN TEKKEN 7 (LEVEL 1) · CDDTreborn/Tekken7_PC-Modding-Guides Wiki
+https://images-ext-1.discordapp.net/external/ClgF9XqPWtTW9BevwVWCNTImWSjqYuGXFvODZD_y88s/https/opengraph.githubassets.com/8d9c99a1e2501233d26efce3f9fc6588b8f9bf8e0b587c07a1a6644e42c7e5d8/CDDTreborn/Tekken7_PC-Modding-Guides
+
+
+[8/10/2022 11:17 AM] cddtreborn
+https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/wiki/STAGE-MODDING-IN-TEKKEN-7-(LEVEL-2)
+
+{Embed}
+https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/wiki/STAGE-MODDING-IN-TEKKEN-7-(LEVEL-2)
+STAGE MODDING IN TEKKEN 7 (LEVEL 2) · CDDTreborn/Tekken7_PC-Modding...
+Various collections of information i've collected regarding modding Tekken 7 PC - STAGE MODDING IN TEKKEN 7 (LEVEL 2) · CDDTreborn/Tekken7_PC-Modding-Guides Wiki
+https://images-ext-1.discordapp.net/external/ClgF9XqPWtTW9BevwVWCNTImWSjqYuGXFvODZD_y88s/https/opengraph.githubassets.com/8d9c99a1e2501233d26efce3f9fc6588b8f9bf8e0b587c07a1a6644e42c7e5d8/CDDTreborn/Tekken7_PC-Modding-Guides
+
+{Reactions}
+👏 (3) 🤩 (3)
+
+[8/27/2022 5:28 AM] cddtreborn
+https://youtu.be/3sC2pm8NzTQ
+
+{Embed}
+RebornMods
+https://www.youtube.com/watch?v=3sC2pm8NzTQ
+TK7 Modding Tools - TK7 Bone Organizer script
+This is a Blender python script that simply isolates the primary bones for the character and places them on a different layer to allow for cleaner posing when retargeting custom mesh.
+
+Copy Pasta or download from my Github;
+https://github.com/CDDTreborn/Tekken7_PC-Modding-Guides/blob/master/TK7_Bone_Organizer_v1.py
+https://images-ext-1.discordapp.net/external/h2JhZW1YbdBb3RRfRMv3TfocR9RTANZ1WlzB2eI39Og/https/i.ytimg.com/vi/3sC2pm8NzTQ/maxresdefault.jpg
+
+{Reactions}
+👌 (5) 10outof10 (4)
+
+[12/14/2022 5:59 AM] mrfletch
+**__Animation Blending Tutorial__**
+Used in movesets to blend animations together - relatively basic but requires understanding cancels, requirements and extraprops
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/1052585634298073109/Animation_Blending.pdf?ex=69bcaa03&is=69bb5883&hm=29e8b681a164d3e007fc4add7698e7f221a4dc8deb200466f9d22ac5aef9c361&
+
+{Reactions}
+💟 (4) 😮 (2)
+
+[1/27/2023 6:55 AM] dennisstanistan
+Started a thread.
+
+
+[2/5/2023 10:06 PM] sonny4546
+https://tekkenmods.com/guide/53/modifying-tekken-7-ui-files-tutorial-advanced
+
+{Embed}
+https://tekkenmods.com/guide/53/modifying-tekken-7-ui-files-tutorial-advanced
+Modifying Tekken 7 UI files Tutorial (Advanced) [UPDATED]
+This will be a tutorial on how to modify Tekken 7's Flash files. It is separated to different methods of modifying it. This guide assumes you already know how to pak the files, Transparenting textures and know how to use the Hex editor.
+https://images-ext-1.discordapp.net/external/Ukh-IfIwKmLYE3gEiOgJEgr32WCJJdUcyPH5X1Kcr50/https/tekkenmods.com/user-content/40/posts/53/thumbnails/785fcd43cb6134e7-719x332.jpg
+
+
+[5/8/2023 10:22 PM] patima.exe
+https://docs.google.com/document/d/1P-B6jvqg2HJfNmF59Dl-thGk35nzS51oZYdpInYsIc8/edit?usp=sharing
+
+{Embed}
+https://docs.google.com/document/d/1P-B6jvqg2HJfNmF59Dl-thGk35nzS51oZYdpInYsIc8/edit?usp=sharing
+Tekken Custom Mesh Toto
+In this toto we will import the blender monkey mesh as a fullhead item in T7 (for Leo)Steps:1- Preparing the mesh in blender 2- Importing to UE4 and folder structure 3- Materials set up 4- Cooking 5- Packing  Additional6- Colorable items 7- Custom default colors 8- Master MI  1- Preparin...
+https://images-ext-1.discordapp.net/external/Wf9mlETdiL_NAQYnR9Ww3t0Zs0cdA3lpN_iWvuWRrMQ/https/lh3.googleusercontent.com/docs/ADP-6oHGTf00I2MMIik-Vz9tzIZWsF3MXeIakaloVAccjODoI2e5MwUsA7texr5Qi_ODGfJSJ-eUDYVjp9zBpRMFXO1iDWKjMLVudGi7zUV8ljn4%3Dw1200-h630-p
+
+
+[5/30/2023 10:52 PM] cddtreborn
+https://www.twitch.tv/videos/1833537979
+
+{Embed}
+https://www.twitch.tv/videos/1833537979
+Steve with Lei Fit Mod Walkthrough - cddtreborn on Twitch
+cddtreborn went live on Twitch. Catch up on their Tekken 7 VOD now.
+https://images-ext-1.discordapp.net/external/h3x5k7kycwyWQYztcckSXgs-EEXE8fY6CJ6EIbF1lkY/https/static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/494c85ee27668d61192a_cddtreborn_41420143465_1685485000/thumb/thumb0-640x360.jpg
+
+
+[7/21/2023 3:20 PM] helix666
+https://youtu.be/rOS9QkAAd90
+
+{Embed}
+Helix
+https://www.youtube.com/watch?v=rOS9QkAAd90
+UAssetGUI Rotate/Translate/Scale/Copy&Paste Tutorial.
+https://images-ext-1.discordapp.net/external/xGxO7bFzmCzRsub8RngElgqc3cR7eAcupnFBw6UnHTk/https/i.ytimg.com/vi/rOS9QkAAd90/sddefault.jpg
+
+{Reactions}
+✨
+
+[11/28/2023 11:25 PM] .umin
+https://www.youtube.com/watch?v=vFaYEBqoqVQ
+
+{Embed}
+우민
+https://www.youtube.com/watch?v=vFaYEBqoqVQ
+TKMoveset2 사용 가이드
+인트로/목차 0:00
+다운로드 00:11
+무브셋 추출 00:52
+무브셋 적용 02:21
+오프라인 플레이 03:06
+온라인 플레이 04:37
+무브셋 편집(기초) 07:33
+아웃트로 11:05
+
+-------------------------------------------------------------
+TKMoveset2
+-------------------------------------------------------------
+깃허브 : https://github.com/Kiloutre/TKMovesets
+
+-----------------------------------------------------------...
+https://images-ext-1.discordapp.net/external/sRf1ajrIz9CqbvSrIp3wNOCbCpkOuaMN2cT4AN831lc/https/i.ytimg.com/vi/vFaYEBqoqVQ/maxresdefault.jpg
+
+{Reactions}
+👍
+
+[1/31/2024 8:52 AM] glowattack
+hello people, i want modding tekken7 but i cannot find  Visual Studio Community 2015 with Update 3, any one have this iso? in the official page not more support it.
+
+
+[1/31/2024 8:54 AM] kulaggin
+[How to download Visual Studio Community Edition 2015 (not 2017)](<https://discord.com/channels/463113467738456067/478971477400748033/1162780168876732467>)
+
+
+[2/6/2024 10:45 AM] glowattack
+this link is obssolette, but this in this page works good now https://tekkenmods.com/guide/50/using-unreal-engine-4-to-mod-tekken-7
+
+{Embed}
+https://tekkenmods.com/guide/50/using-unreal-engine-4-to-mod-tekken-7
+Using Unreal Engine 4 to Mod Tekken 7
+This tutorial is the bible of modding Tekken 7 using Unreal Engine 4.
+https://images-ext-1.discordapp.net/external/t-wWEryTlwP3oFpJvCXCL9OXgz_gG55lQXNn809uGEc/https/dist.tekkenmods.com/dist-cache/1920/1/posts/50/thumbnails/75df3758d12242c9-1920x1044.jpg
+
+
+[3/6/2024 12:37 PM] funnyorangcat
+hey i hate to ask 2 years after you've posted this, but would you happen to know how to fix this when attempting to view t7 assets today? might just be a me-issue, i'm not very experienced with t7 modding but i wanted to extract all the in-game button icons after i had done it for t8 a couple days ago
+
+{Attachments}
+https://cdn.discordapp.com/attachments/814992590574583828/1215035614546890812/image.png?ex=69bc5e98&is=69bb0d18&hm=c7bf51babb2ac7bf911f8818246c74d7a2dedd7b5759b5fcae50ccac0034f9f2&
+
+
+[3/6/2024 5:00 PM] zeerowiibu
+The tutorial is no longer needed as you can just change the UE Version on FModel to "Tekken 7"
+
+
+[3/6/2024 5:00 PM] zeerowiibu
+You should be able to open it
+
+
+[3/6/2024 5:00 PM] funnyorangcat
+oh shit
+
+
+[3/6/2024 5:00 PM] funnyorangcat
+tyty!
+
+
+[3/7/2024 2:14 AM] sonny4546
+I should really delete that guide later
+
+
+[3/7/2024 2:14 AM] sonny4546
+I keep forgetting to delete it
+
+
+==============================================================
+Exported 86 message(s)
+==============================================================
