@@ -1,0 +1,4447 @@
+==============================================================
+Guild: Modding Zaibatsu
+Channel: TEKKEN 7 / tk7-usm
+==============================================================
+
+[2/22/2022 4:47 AM] a5tronomy (pinned)
+Tekken 7 USM Key: **00A1CACCC4CF453D**
+
+
+[2/22/2022 4:47 AM] a5tronomy
+Pinned a message.
+
+
+[2/22/2022 4:47 AM] sonny4546
+Yep that's the one i used
+
+
+[2/22/2022 4:47 AM] sonny4546
+You pinned it on #general-chat
+
+
+[2/22/2022 4:48 AM] patima.exe
+Hello do we have custom USM tut yet?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/945663461243904000/Screenshot_20210425-122242.png?ex=69bd423a&is=69bbf0ba&hm=ceae65d99335669519b818dd62f35b055ba72467017f1d0544867daa0c485f4f&
+
+
+[2/22/2022 4:51 AM] a5tronomy
+bruv, no
+
+{Reactions}
+uncanny (2)
+
+[2/22/2022 4:51 AM] a5tronomy
+I just made the channel for discussion and future updates
+
+
+[2/22/2022 4:52 AM] a5tronomy
+yeah Ik, I just posted it here again as this channel is for editing usms
+
+
+[2/22/2022 4:54 AM] sonny4546
+Tool not done yet lol the creator is still building his tool on ffmpeg
+
+
+[2/22/2022 5:02 AM] patima.exe
+https://tenor.com/view/kung-fu-panda-po-kung-fu-panda-furious-five-gif-20411959
+
+{Embed}
+https://tenor.com/view/kung-fu-panda-po-kung-fu-panda-furious-five-gif-20411959
+https://images-ext-1.discordapp.net/external/uCJImEpejncLEv0vEoX9_dJxiHIgx1cuzb55F6TICT0/https/media.tenor.co/images/d204094c2658a5bd012dd5d1953afec6/tenor.png
+
+
+[2/22/2022 5:20 AM] the_ressen
+👀 👀 👀
+
+
+[2/22/2022 8:47 AM] hungarian
+what is a USM key tho?
+
+
+[2/22/2022 9:49 AM] a5tronomy
+usm is the video file format tekken 7 uses
+
+
+[2/22/2022 9:49 AM] a5tronomy
+and the key is for de/encrypting them
+
+
+[2/22/2022 9:49 AM] a5tronomy
+as the pc versions usms are encrypted
+
+
+[2/22/2022 11:05 AM] hungarian
+ah
+
+
+[2/22/2022 11:05 AM] hungarian
+wtf
+
+
+[2/22/2022 2:19 PM] cddtreborn
+i want baby faces for all chars XD
+
+
+[2/22/2022 2:19 PM] cddtreborn
+But on topic the story mode is usm based right...
+
+
+[2/22/2022 2:19 PM] cddtreborn
+So we could one day make new story XD
+
+
+[2/22/2022 7:34 PM] patima.exe
+Exactly what i want 👀 👀 👀 👀
+
+
+[2/22/2022 7:35 PM] patima.exe
+I saw a pic of panda with baby face before lmao
+
+
+[2/23/2022 5:25 AM] a5tronomy
+@Sonny try 0xC4CF453D00A1CACC (I doubt its going to work as its still vp9 but you never now)
+
+
+[2/23/2022 5:39 AM] a5tronomy
+Im trying to get in touch with the guy who made WannaCRI to see if he could isolate the encryption function for us
+
+{Reactions}
+Dorime yeaaaBoi
+
+[2/23/2022 3:06 PM] sonny4546
+He has a discord account it's donmai#1493
+
+
+[2/23/2022 3:08 PM] sonny4546
+Okay I'll try
+
+
+[2/23/2022 4:05 PM] sonny4546
+didn't work
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/946196219171074048/unknown.png?ex=69bd3826&is=69bbe6a6&hm=2f1999339a30c76c8d66929452f354f5787359e7581d0fe9af61e2c069182792&
+
+
+[2/23/2022 4:33 PM] a5tronomy
+@Sonny See if you can contact him
+
+
+[2/23/2022 4:33 PM] a5tronomy
+I already know how to create usms that work with tekken 7
+
+
+[2/23/2022 4:34 PM] a5tronomy
+we only need the encryption part
+
+
+[2/23/2022 4:40 PM] sonny4546
+what should I ask?
+
+
+[2/23/2022 4:47 PM] a5tronomy
+If he could isolate the encryption function
+
+
+[2/23/2022 4:47 PM] a5tronomy
+so that we can just encrypt an unencrypted/decrypted usm
+
+
+[2/23/2022 5:23 PM] sonny4546
+okay
+
+
+[2/25/2022 6:43 PM] kingsoftekken_aka_mohsen5asim
+so can we just simply PLAY a usm video file?? like in a video player?? is that possible yet?
+
+
+[2/25/2022 7:49 PM] sonny4546
+No, You have to extract the video in the usm first to play it.
+
+{Reactions}
+10outof10
+
+[2/26/2022 3:54 AM] zeerowiibu
+test
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/947099304756125737/2022-02-26_18-53-55.mp4?ex=69bd3576&is=69bbe3f6&hm=c9561265da9dc6dee1dd34302348198adf0a122f261ded40caa24d61fda7c4fc&
+
+
+[2/26/2022 3:54 AM] zeerowiibu
+(tryna extracting it as m2v)
+
+
+[2/26/2022 3:56 AM] sonny4546
+but why?
+
+
+[2/26/2022 3:57 AM] zeerowiibu
+i have a bit of an idea, so I wanna try smth
+
+
+[2/28/2022 11:25 AM] mahrlx
+this is what happened when I tried to replace the menu usms it also had the sounds from the video :hah:
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/947937627355635742/20220214024459_1.jpg?ex=69bd9f36&is=69bc4db6&hm=2658b0d8a385905a02bef0f4b6a6511e243845d8bc616ff83295f39ff3beadea&
+https://cdn.discordapp.com/attachments/945662878097219585/947937627628269678/20220214024447_1.jpg?ex=69bd9f36&is=69bc4db6&hm=20103a057e4348f3e725e36742f02374d73016b7d9b815035cfbfb55d76442eb&
+
+
+[2/28/2022 11:47 AM] zeerowiibu
+well... game assets usm works fine (PC usm only)
+
+
+[2/28/2022 11:48 AM] zeerowiibu
+we still need a remux tool to encrypt the key into it
+
+
+[2/28/2022 2:45 PM] a5tronomy
+I mean if someone with Python knowledge is willing to look into some source code, we might be able to extract a encryption function
+
+
+[2/28/2022 3:28 PM] sonny4546
+The tool creator still hasn't replied yet :FeelsArisMan:
+
+
+[2/28/2022 5:14 PM] zeerowiibu
+:TFW:
+
+
+[2/28/2022 7:15 PM] leakegg
+link me the source code. I may take a look whenever I have free time. no promises.
+
+
+[2/28/2022 7:19 PM] leakegg
+I wouldn't be surprised if it's using a HMAC-MD5–96 encryption base function.
+
+
+[2/28/2022 7:25 PM] sonny4546
+https://github.com/donmai-me/WannaCRI
+
+{Embed}
+https://github.com/donmai-me/WannaCRI
+GitHub - donmai-me/WannaCRI: Criware media formats library
+Criware media formats library. Contribute to donmai-me/WannaCRI development by creating an account on GitHub.
+https://images-ext-1.discordapp.net/external/R8N1L_FRj90s2U4QxQBrUfs93rFbWPihZwG-wo2bRn0/https/opengraph.githubassets.com/472e15114680a2105c20b911dcd0036a4b8869218a5821053c362c48e804ff27/donmai-me/WannaCRI
+
+
+[2/28/2022 7:25 PM] sonny4546
+this one?
+
+
+[2/28/2022 7:32 PM] leakegg
+Is that the one tk7 uses?
+
+
+[2/28/2022 7:33 PM] leakegg
+Because, I might've found the video and audio packets encryption of the code already
+
+{Reactions}
+👀
+
+[2/28/2022 7:40 PM] leakegg
+literally y'all could've just go into each file just `CTRL+F` type `encrypt`....there you go.
+
+
+[2/28/2022 7:59 PM] sonny4546
+Oh my bad I thought you were talking about the tool
+
+
+[3/4/2022 4:49 AM] kfujr
+Is there a way to mod this video? in the main menu
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/949287568615288852/unknown.png?ex=69bd4271&is=69bbf0f1&hm=987afaafc21d693fa59f46a64437aec109a9ab72e90cfe876d061a5f83e295a8&
+
+
+[3/4/2022 5:16 AM] sonny4546
+Nope, replacing won't work too main menu usm has a different aspect ratio than other usms
+
+
+[3/4/2022 6:15 AM] kfujr
+😦
+
+
+[3/12/2022 8:53 PM] olcadan13
+wait really
+
+
+[3/12/2022 8:53 PM] olcadan13
+i saw a bunch of splash mods on deviantart and assumed it replaced that video
+
+
+[3/12/2022 8:56 PM] sonny4546
+splash mods is the one that replaces the picture that shows up before tekken opens
+
+
+[3/12/2022 9:00 PM] olcadan13
+ohhh
+
+
+[3/12/2022 9:01 PM] olcadan13
+the one that pops up for like 2 seconds ?:kek:
+
+
+[3/12/2022 9:03 PM] sonny4546
+ye
+
+
+[3/16/2022 11:53 AM] ludenous
+So no hope of putting Ultra's/IamOP's breakdancing Harada on the main menu :FeelsArisMan: :FeelsArisMan: :FeelsArisMan:
+
+
+[3/16/2022 12:05 PM] a5tronomy
+not yet
+
+
+[3/16/2022 12:05 PM] a5tronomy
+we only need an encryption tool
+
+{Reactions}
+monkahmm
+
+[3/20/2022 4:11 PM] kfujr
+How do I extract USM to m2v?
+
+
+[3/20/2022 4:15 PM] a5tronomy
+https://discord.com/channels/463113467738456067/729626975303630848/827874351465627669
+
+
+[3/20/2022 4:15 PM] kfujr
+Thank you good sir.
+
+
+[3/21/2022 4:23 AM] kfujr
+so i tryed to make a custom usm and I got a Black screen. Anybody knows how to fix this problem?
+
+
+[3/21/2022 4:24 AM] kfujr
+it's similar to this one
+
+
+[3/21/2022 4:26 AM] sonny4546
+custom usm doesn't work
+
+
+[3/21/2022 4:26 AM] kfujr
+explain this then
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/955427272465203220/unknown.png?ex=69bdd7bc&is=69bc863c&hm=49962cd91287d34c389f48b569dea5686c81bc050abe6f05643f7c9a2516d296&
+
+
+[3/21/2022 4:28 AM] sonny4546
+It's a swap If I remember correctly
+
+
+[3/21/2022 4:28 AM] sonny4546
+you can see his message that the game hanged when he made a custom usm
+
+
+[3/21/2022 4:29 AM] sonny4546
+the picture is separate from the first message
+
+
+[3/21/2022 6:25 AM] kfujr
+uh
+
+
+[3/21/2022 6:44 AM] kfujr
+so replacement is the only way..
+
+
+[3/21/2022 6:44 AM] a5tronomy
+Unless someone writes an encryption tool, yeah
+
+
+[3/21/2022 6:48 AM] kfujr
+I tryed to add this on online
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/955462960740982894/Untitled.mp4?ex=69bd5039&is=69bbfeb9&hm=deeb524e506f10f896df0cbe2ce2b980d828748d8b1bf16aeb3f0b3427692edd&
+
+
+[3/21/2022 6:48 AM] kfujr
+yea i know it's just changed colors but it looks cool for me haha
+
+
+[3/24/2022 4:43 AM] kingsoftekken_aka_mohsen5asim
+how does one get a .usm from a uasset file ? umodel shows and extracts uasset files only....
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/956518715518754867/unknown.png?ex=69bddbb9&is=69bc8a39&hm=47db5f8d4002e33396c8f1757ae2f20e7fe9e5a1ec87a81eb6fe7830ac1a9b03&
+
+
+[3/24/2022 4:44 AM] a5tronomy
+those are only assets to reference the actual usms
+
+{Reactions}
+10outof10
+
+[3/24/2022 4:44 AM] a5tronomy
+which are outside of the pak files
+
+
+[3/24/2022 4:49 AM] kingsoftekken_aka_mohsen5asim
+oh ok thanks.....
+
+
+[3/24/2022 5:01 AM] kingsoftekken_aka_mohsen5asim
+and thank you for making this 🙂 https://discord.com/channels/463113467738456067/945662878097219585/955243097435021332
+
+
+[3/28/2022 3:22 AM] a5tronomy
+News soon...
+
+
+[3/28/2022 3:22 AM] a5tronomy
+👀
+
+
+[3/28/2022 3:24 AM] zeerowiibu
+👀
+
+
+[3/28/2022 3:36 AM] sonny4546
+:atpGasm::atpGasm::atpGasm:
+
+
+[3/28/2022 4:34 AM] patima.exe
+👀 👀 👀 👀 👀 👀
+
+
+[3/28/2022 4:35 AM] patima.exe
+* Heavy breathing *
+
+
+[3/28/2022 5:47 AM] a5tronomy
+@Modder
+
+
+[3/28/2022 5:47 AM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/957984318465130496/unknown.png?ex=69bd41ec&is=69bbf06c&hm=afbec37e2abaf27b265c9974f36c92fe4ad52699fbc5ed2d1217469caf9d7353&
+
+
+[3/28/2022 5:47 AM] a5tronomy
+Custom USMs work now
+
+
+[3/28/2022 5:47 AM] a5tronomy
+:pog:
+
+
+[3/28/2022 5:47 AM] leakegg
+:HaradaNice:
+
+
+[3/28/2022 5:48 AM] leakegg
+I better now see rickroll usm(s)
+
+
+[3/28/2022 5:48 AM] leakegg
+https://tenor.com/view/rickroll-roll-rick-never-gonna-give-you-up-never-gonna-gif-22954713
+
+{Embed}
+https://tenor.com/view/rickroll-roll-rick-never-gonna-give-you-up-never-gonna-gif-22954713
+https://images-ext-1.discordapp.net/external/GZjSnQhRlIemjDHTId6wlBI8M974GP0fETjxfn1nqLM/%3Fc%3DVjFfZGlzY29yZA/https/media.tenor.com/x8v1oNUOmg4AAAAD/rickroll-roll.png
+
+{Reactions}
+kek
+
+[3/28/2022 5:48 AM] sonny4546
+Hell yeah
+
+
+[3/28/2022 5:49 AM] patima.exe
+I'm gonna screm
+
+
+[3/28/2022 5:49 AM] patima.exe
+I'M GONNA SCREM
+
+
+[3/28/2022 5:49 AM] patima.exe
+Aaaaaaaaa
+
+
+[3/28/2022 5:50 AM] sonny4546
+:pepelove:
+
+
+[3/28/2022 5:50 AM] iyulien
+Would love to see tekken anounncer mods replace get ready for the next battle
+
+{Reactions}
+this (2)
+
+[3/28/2022 5:51 AM] patima.exe
+We can replace main story vids?
+
+
+[3/28/2022 5:51 AM] patima.exe
+👀 👀 👀 👀
+
+
+[3/28/2022 5:51 AM] sonny4546
+Yea
+
+
+[3/28/2022 5:51 AM] flakevalentine
+replace every vid with rick roll
+
+
+[3/28/2022 5:52 AM] patima.exe
+April 1
+
+
+[3/28/2022 5:53 AM] flakevalentine
+u got 3 days, use them well
+
+
+[3/28/2022 5:54 AM] patima.exe
+:wow: :wow: :wow:
+
+
+[3/28/2022 6:03 AM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/957988418133045268/unknown.png?ex=69bd45bd&is=69bbf43d&hm=0940000c082e94c469625cf6ba1e95bdf97480c79af712a54ad48fdee6b8c0e5&
+
+
+[3/28/2022 6:04 AM] koenji
+Round 2 PC 👀
+
+
+[3/28/2022 6:05 AM] koenji
+Great era of tekken modding.
+
+
+[3/28/2022 6:05 AM] koenji
+He doing few more tests as well
+
+
+[3/28/2022 6:06 AM] thei3arracuda
+*makes Tekken 4 smoke screen video for character select*
+
+
+[3/28/2022 6:06 AM] thei3arracuda
+What res are the original videos?
+
+
+[3/28/2022 6:06 AM] thei3arracuda
+1080p?
+
+
+[3/28/2022 6:08 AM] koenji
+a lot of videos in the game are 1280 x 720
+
+
+[3/28/2022 6:08 AM] koenji
+but bigger video resolutions (1080p) works
+
+
+[3/28/2022 6:08 AM] thei3arracuda
+Nice
+
+
+[3/28/2022 6:08 AM] koenji
+need more testing tho
+
+
+[3/28/2022 6:08 AM] thei3arracuda
+Thanks for all the great work everyone
+
+
+[3/28/2022 6:10 AM] thei3arracuda
+I am getting the t4 menu textures
+
+
+[3/28/2022 6:10 AM] thei3arracuda
+Most of the backgrounds are just textures
+
+
+[3/28/2022 6:10 AM] thei3arracuda
+Then I can bake them into a video later
+
+
+[3/28/2022 6:17 AM] patima.exe
+Can I have potato usm :Kappa:
+
+
+[3/28/2022 6:17 AM] patima.exe
+Lol
+
+
+[3/28/2022 6:18 AM] a5tronomy
+no
+
+
+[3/28/2022 6:18 AM] patima.exe
+Main menu to character select takes 20 seconds :uncanny:
+
+
+[3/28/2022 6:18 AM] patima.exe
+Probably because of my laptop
+
+
+[3/28/2022 6:18 AM] patima.exe
+6ram gang
+
+
+[3/28/2022 6:19 AM] patima.exe
+:COPIUM:
+
+
+[3/28/2022 6:19 AM] koenji
+i dont think that's the usm's fault? dunno
+
+
+[3/28/2022 6:19 AM] koenji
+actually probably plausible
+
+
+[3/28/2022 6:19 AM] koenji
+did you test it with a smaller usm
+
+
+[3/28/2022 6:19 AM] koenji
+like one of the bowling ones
+
+
+[3/28/2022 6:20 AM] thei3arracuda
+Use a t1 video
+
+{Reactions}
+gday
+
+[3/28/2022 6:20 AM] patima.exe
+Never tried
+But it would be worth it to make it more playable
+
+
+[3/28/2022 6:21 AM] thei3arracuda
+Keep in mind they will have sound
+
+
+[3/28/2022 6:21 AM] patima.exe
+Oh
+
+
+[3/28/2022 6:21 AM] thei3arracuda
+But for testing it will be optimal
+
+
+[3/28/2022 6:21 AM] thei3arracuda
+240p or less
+
+
+[3/28/2022 6:21 AM] patima.exe
+:Dorime:
+
+
+[3/28/2022 6:22 AM] koenji
+if your pc struggling to run a usm that's pretty bad
+
+
+[3/28/2022 6:22 AM] koenji
+the video format is pretty good
+
+
+[3/28/2022 6:22 AM] koenji
+lol
+
+
+[3/28/2022 6:23 AM] patima.exe
+:fbm:
+
+
+[3/28/2022 6:24 AM] thetrexx
+custom usms holy fuckin hell
+
+
+[3/28/2022 6:24 AM] thetrexx
+cant wait to use this
+
+
+[3/28/2022 6:24 AM] thetrexx
+great work dudes
+
+
+[3/28/2022 6:25 AM] thei3arracuda
+Ai upscaled t4 intro 🙂
+
+
+[3/28/2022 6:34 AM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/957996197602279454/unknown.png?ex=69bd4cfc&is=69bbfb7c&hm=e5586975d539b0a281851a5ee955541f1e69113cfbf48a60c5b6c554405fb8ce&
+
+
+[3/28/2022 6:34 AM] a5tronomy
+Im gonna write a guide for it soon
+
+{Reactions}
+😮
+
+[3/28/2022 6:40 AM] sonny4546
+:sheeeesh:
+
+
+[3/28/2022 6:41 AM] ultraboy.
+What are you going to mod in
+
+
+[3/28/2022 6:43 AM] sonny4546
+I don't have an idea yet lol might make a simple usm mod on Get ready for the next battle screen.
+
+
+[3/28/2022 6:43 AM] ultraboy.
+:Dorime:
+
+
+[3/28/2022 6:47 AM] thei3arracuda
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/957999334950064198/unknown.png?ex=69bd4fe8&is=69bbfe68&hm=5af9da60c614d6dff70d341f82dc5f0da7ef9117eb6d36dff9fd77170a26ca1c&
+
+
+[3/28/2022 6:47 AM] thei3arracuda
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/957999385592094790/unknown.png?ex=69bd4ff4&is=69bbfe74&hm=930fb7bb25f239cf8f56bb07d029713894ff24d0b6f3595595f64deafc7c0250&
+
+
+[3/28/2022 6:47 AM] thei3arracuda
+EZ
+
+
+[3/28/2022 6:49 AM] thei3arracuda
+just need an animated smoke screen and it is done
+
+
+[3/28/2022 7:11 AM] thei3arracuda
+options menu colors if needed
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958005406158962688/unknown.png?ex=69bd558f&is=69bc040f&hm=a2d51b3b3cbebcdbba1056d18fd54776a0ed2fe51b8b32a9360467bfdaeac429&
+
+
+[3/28/2022 7:28 AM] patima.exe
+:PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :pepeLaughing:
+
+
+[3/28/2022 7:28 AM] a5tronomy
+I saw that stoner
+
+
+[3/28/2022 7:28 AM] a5tronomy
+:Kappa:
+
+
+[3/28/2022 7:29 AM] patima.exe
+I'm tapping too fast I'm selecting the wrong emotes lol
+
+
+[3/28/2022 8:29 AM] thei3arracuda
+Well I guess T4 Reborn will get updated the day it releases
+
+
+[3/28/2022 9:33 AM] zeerowiibu
+Let's.
+
+
+[3/28/2022 9:33 AM] zeerowiibu
+FUCKING
+
+
+[3/28/2022 9:33 AM] zeerowiibu
+GOOOOOOOOOOOOO
+
+
+[3/28/2022 9:39 AM] patima.exe
+:PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited:
+
+
+[3/28/2022 9:46 AM] a5tronomy
+@Modder #tk7-tutorial-links
+
+{Reactions}
+yescat (2)
+
+[3/28/2022 9:47 AM] thei3arracuda
+:Pog:
+
+
+[3/28/2022 9:47 AM] thei3arracuda
+thanks!
+
+
+[3/28/2022 9:48 AM] patima.exe
+https://tenor.com/view/yes-yas-excited-baby-cheering-gif-12101861
+
+{Embed}
+https://tenor.com/view/yes-yas-excited-baby-cheering-gif-12101861
+https://images-ext-1.discordapp.net/external/p93PWkXt30GWlZvxFbgC3JbIfbr7s-bikccTi4ZMuAM/%3Fc%3DVjFfZGlzY29yZA/https/media.tenor.com/cuGev1KFtZkAAAAD/yes-yas.png
+
+
+[3/28/2022 9:51 AM] a5tronomy
+Im also creating a guide for creating custom usms rn
+
+
+[3/28/2022 9:52 AM] patima.exe
+:PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited:
+
+
+[3/28/2022 9:53 AM] peraliq
+ok im waiting for cursed usm's
+
+
+[3/28/2022 9:53 AM] peraliq
+:hah:
+
+
+[3/28/2022 9:54 AM] thei3arracuda
+hmmm
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958046327969816658/unknown.png?ex=69bd7bac&is=69bc2a2c&hm=36740f12358923a1b4a450205b59b9b6fefda9f97a561ca8c394faea635bc0d6&
+
+
+[3/28/2022 9:54 AM] thei3arracuda
+I am fucking up as always
+
+
+[3/28/2022 9:55 AM] patima.exe
+Waiting for Tekken memes usm
+
+
+[3/28/2022 9:55 AM] patima.exe
+👀 👀 👀
+
+
+[3/28/2022 9:56 AM] alik3112
+Imagine Knee's "Please stop, Change character"
+
+
+[3/28/2022 10:01 AM] patima.exe
+:pepeLaughing:
+
+
+[3/28/2022 10:08 AM] helix666
+How long until somebody has Tekken 🅱️orno as every video
+
+
+[3/28/2022 10:08 AM] helix666
+Dramatic fight
+
+
+[3/28/2022 10:08 AM] helix666
+Immediately transitions into characters railing
+
+
+[3/28/2022 10:08 AM] helix666
+:uncanny:
+
+
+[3/28/2022 10:08 AM] patima.exe
+:uncanny:
+
+
+[3/28/2022 10:14 AM] thei3arracuda
+Yeah I have no idea what I am doing
+
+
+[3/28/2022 10:20 AM] thei3arracuda
+fixed it
+
+
+[3/28/2022 10:22 AM] a5tronomy
+Creation guide is in #tk7-tutorial-links
+
+
+[3/28/2022 10:33 AM] patima.exe
+:TriDance:
+
+
+[3/28/2022 10:33 AM] patima.exe
+:pepeD:
+
+
+[3/28/2022 10:33 AM] patima.exe
+:HACKERMAN:
+
+
+[3/28/2022 10:33 AM] patima.exe
+:CrabPls:
+
+
+[3/28/2022 10:34 AM] wolfe_tk
+Do what now
+
+
+[3/28/2022 10:34 AM] wolfe_tk
+What is this for
+
+
+[3/28/2022 10:35 AM] wolfe_tk
+Tell me this isn't for custom animations. I don't need the temptation
+
+
+[3/28/2022 10:37 AM] a5tronomy
+nah
+
+
+[3/28/2022 10:37 AM] a5tronomy
+custom videos
+
+
+[3/28/2022 11:13 AM] thei3arracuda
+anyone know what character select usm name is?
+
+
+[3/28/2022 11:22 AM] thei3arracuda
+hmmm
+
+
+[3/28/2022 11:23 AM] thei3arracuda
+got everything to work but the encryption now
+
+
+[3/28/2022 11:23 AM] thei3arracuda
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958068932479168542/unknown.png?ex=69bd90b9&is=69bc3f39&hm=94c7cdb70e9edc700e7a2a67b5b074d9c039c9445ab8f99f3d6813cfcdf20df0&
+
+
+[3/28/2022 11:25 AM] a5tronomy
+You need to tell Windows to open .py files with Python by default
+
+
+[3/28/2022 11:26 AM] thei3arracuda
+okay I gotta find python
+
+
+[3/28/2022 11:28 AM] thei3arracuda
+i uninstalled 2.7 and installed 3.8
+
+
+[3/28/2022 11:28 AM] thei3arracuda
+But now I have no idea where I can find it
+
+
+[3/28/2022 11:30 AM] thei3arracuda
+before uninstalling 2.7 I couldn't follow the guide because it didn't let me install WannaCRI
+
+
+[3/28/2022 11:34 AM] thei3arracuda
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958071682285862942/unknown.png?ex=69bd9349&is=69bc41c9&hm=caca47efa8d65499e73f57c9ff1f135d8af6d5160c915b523d8786f684a84700&
+
+
+[3/28/2022 11:34 AM] thei3arracuda
+🤔
+
+
+[3/28/2022 11:35 AM] a5tronomy
+Well you dont have WannaCRI installed rn
+
+
+[3/28/2022 11:36 AM] thei3arracuda
+cmd tells me I do
+
+
+[3/28/2022 11:36 AM] thei3arracuda
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958072092526530570/unknown.png?ex=69bd93aa&is=69bc422a&hm=e762564e72cc8ce0c24f7be2278472eba79aa1705b574c371323a3c49cbbcb12&
+
+
+[3/28/2022 11:36 AM] thei3arracuda
+I think so at least
+
+
+[3/28/2022 11:36 AM] thei3arracuda
+already satisfied
+
+
+[3/28/2022 11:37 AM] thei3arracuda
+or maybe it is installed in the wrong place 💀
+
+
+[3/28/2022 11:37 AM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958072475915268156/unknown.png?ex=69bd9406&is=69bc4286&hm=c05122a85a826eeccd8b31052648cc7e2fe7aadaef4ca9d1ae69a00177753a16&
+
+
+[3/28/2022 11:37 AM] a5tronomy
+it is
+
+
+[3/28/2022 11:38 AM] thei3arracuda
+Yeah I just saw that
+
+
+[3/28/2022 11:38 AM] thei3arracuda
+:LUL:
+
+
+[3/28/2022 11:38 AM] thei3arracuda
+but I am close to getting this working
+
+
+[3/28/2022 11:40 AM] thei3arracuda
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958073214410555442/unknown.png?ex=69bd94b6&is=69bc4336&hm=461fe54291c76b895cc51f9ab2ce4109b95e190fdd4fede0cafe20ab20613fd3&
+
+
+[3/28/2022 11:40 AM] thei3arracuda
+@a5tronomy
+
+
+[3/28/2022 11:41 AM] thei3arracuda
+we in bois
+
+
+[3/28/2022 11:41 AM] a5tronomy
+gj
+
+
+[3/28/2022 11:41 AM] thei3arracuda
+great job
+
+
+[3/28/2022 11:41 AM] thei3arracuda
+Thank you
+
+
+[3/28/2022 11:41 AM] patima.exe
+:PepeExcited: :PepeExcited: :PepeExcited: :PepeExcited:
+
+
+[3/28/2022 11:42 AM] thei3arracuda
+now
+
+
+[3/28/2022 11:42 AM] thei3arracuda
+how do I get this to loop nicely :LUL:
+
+
+[3/28/2022 11:42 AM] leakegg
+trial and error
+
+
+[3/28/2022 11:42 AM] thei3arracuda
+I think I just need to cut the video correctly
+
+
+[3/28/2022 11:43 AM] leakegg
+`trial and error`
+
+
+[3/28/2022 11:43 AM] thei3arracuda
+smoke is not the easiest thing to cut nicely :LUL:
+
+
+[3/28/2022 11:51 AM] thei3arracuda
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958075902619684934/Tekken_7_2022.03.28_-_20.51.01.02.mp4?ex=69bd9737&is=69bc45b7&hm=5c5010bdc635d4afad29081fa98f4ecbfe9f80e7b958b9a208ebd944bc0497b0&
+
+
+[3/28/2022 11:55 AM] thei3arracuda
+good luck with all your memes bois
+
+
+[3/28/2022 9:10 PM] sonny4546
+pogchamp
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958216672823627796/customusm.mp4?ex=69bd7191&is=69bc2011&hm=39b86a4e410b35e29f85ef96ed560a93ec32f1f539929aa494ec8b2866dd0d72&
+
+
+[3/28/2022 9:23 PM] wolfe_tk
+Oh shit wait
+
+
+[3/28/2022 9:23 PM] wolfe_tk
+I can make the Shinra level better
+
+{Reactions}
+this
+
+[3/28/2022 11:53 PM] the_ressen
+:FeelsEddyMan: :kazwot: :atpGasm:
+
+
+[3/29/2022 12:53 AM] thei3arracuda
+any tips for replacing the main menu videos?
+
+
+[3/29/2022 12:53 AM] thei3arracuda
+I am not 100% sure which ones to replace
+
+
+[3/29/2022 12:53 AM] thei3arracuda
+and the time I tried yesterday gave me a fucked up glitch video
+
+
+[3/29/2022 12:58 AM] thei3arracuda
+also ideal render settings would be cool to know too
+
+
+[3/29/2022 12:58 AM] thei3arracuda
+as a guideline
+
+
+[3/29/2022 12:58 AM] sonny4546
+You have to make it same with the default main menu the resolution is 1920x2160, it looks like this.
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958273888591167508/unknown.png?ex=69bda6da&is=69bc555a&hm=fe11a38cc043b6bb3a233f60dead32364e49a2088dc706660097048432a7fac5&
+
+
+[3/29/2022 12:58 AM] sonny4546
+That is specifically for main menu videos
+
+
+[3/29/2022 12:59 AM] thei3arracuda
+that is weird
+
+
+[3/29/2022 1:02 AM] sonny4546
+Tekken uses the lower part of the video which has a bluish band for the main menu. It then switches to the top one when It is loading. afaik
+
+
+[3/29/2022 1:09 AM] thei3arracuda
+I see
+
+
+[3/29/2022 1:09 AM] thei3arracuda
+thank you
+
+
+[3/29/2022 1:10 AM] thei3arracuda
+@Sonny do you know which files are all the main menus?
+
+
+[3/29/2022 1:10 AM] sonny4546
+this ones
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958276982674694174/unknown.png?ex=69bda9bc&is=69bc583c&hm=e29084b9560c4fafa4585b1c1902533421e694fe89519d2bf470c052e62c5394&
+
+
+[3/29/2022 1:10 AM] sonny4546
+unless I missed one
+
+
+[3/29/2022 1:10 AM] sonny4546
+Online.usm too I think
+
+
+[3/29/2022 1:15 AM] the_ressen
+yeaaa boi
+
+
+[3/29/2022 1:15 AM] the_ressen
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958278322662559744/20220329051501_1.jpg?ex=69bdaafc&is=69bc597c&hm=1739367b467de4f61c3e074faeac5aa0d58eaf2d2f65f38f765ef85c48302a0c&
+
+
+[3/29/2022 1:15 AM] the_ressen
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958278331386695720/20220329051456_1.jpg?ex=69bdaafe&is=69bc597e&hm=92acebf634e797e271932c2694e0eb0f854f2f6ec7d8c5c9e156c157c0eb44c4&
+
+
+[3/29/2022 1:16 AM] patima.exe
+:PogU: :PogU: :PogU: :PogU: :PogU:
+
+
+[3/29/2022 1:16 AM] patima.exe
+NICE
+
+
+[3/29/2022 1:16 AM] thei3arracuda
+Hey cool
+
+
+[3/29/2022 1:16 AM] the_ressen
+Android Phone wallpapers lmao
+
+
+[3/29/2022 1:16 AM] thei3arracuda
+you stitched together two videos like Saiki said?
+
+
+[3/29/2022 1:16 AM] patima.exe
+I need to make Leo simp simulator
+
+{Reactions}
+kek
+
+[3/29/2022 1:16 AM] the_ressen
+nope
+
+
+[3/29/2022 1:16 AM] the_ressen
+I just stretched it to 1920x1080px
+
+
+[3/29/2022 1:17 AM] thei3arracuda
+I need a guide for the main menu 💀
+
+
+[3/29/2022 1:17 AM] the_ressen
+it's basically what Saiki said
+
+
+[3/29/2022 1:17 AM] the_ressen
+replacing all the mainmenu usm files
+
+
+[3/29/2022 1:18 AM] thei3arracuda
+using a 1080p video gave me glitchy flashing green screen
+
+
+[3/29/2022 1:20 AM] thei3arracuda
+You can now make custom videos for modded stages
+
+{Reactions}
+this
+
+[3/29/2022 1:20 AM] thei3arracuda
+I just realised that
+
+
+[3/29/2022 1:22 AM] abovehuman_
+yeah...
+as if you dont already have to do enough shit to make a custom stage
+
+
+[3/29/2022 1:22 AM] thei3arracuda
+I mean it's your mod
+
+
+[3/29/2022 1:23 AM] thei3arracuda
+You can do whatever you want
+
+
+[3/29/2022 1:23 AM] abovehuman_
+damn...very profound
+
+
+[3/29/2022 1:26 AM] thei3arracuda
+I can't even convert videos into usms rn
+
+
+[3/29/2022 1:27 AM] thei3arracuda
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958281189196714014/unknown.png?ex=69bdada7&is=69bc5c27&hm=46a8f646305dc0e0108492c9684513bb922c29fce33cfe6ca36a60352abe2715&
+
+
+[3/29/2022 1:29 AM] thei3arracuda
+It encodes up to 90% then stops each time
+
+
+[3/29/2022 1:38 AM] flakevalentine
+now do this for the mainmenu
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958283880237002772/windows_xp_bliss-wide.png?ex=69bdb029&is=69bc5ea9&hm=01d0fb84d18e98881986ee82644d44d970d5ca9f4955d952dc896c97287642d3&
+
+
+[3/29/2022 1:38 AM] flakevalentine
+:LeeKEK:
+
+
+[3/29/2022 1:39 AM] the_ressen
+:atpGasm: 👏
+
+
+[3/29/2022 1:43 AM] alik3112
+Window XP starting sound when
+
+
+[3/29/2022 1:43 AM] thei3arracuda
+replace the sound on the title screen with it
+
+
+[3/29/2022 1:44 AM] thei3arracuda
+and then have the wallpaper come up
+
+
+[3/29/2022 1:47 AM] the_ressen
+damn, now I can put Leake's Kuni II wallpaper on main menu
+
+
+[3/29/2022 1:47 AM] the_ressen
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958286221778493480/unknown.png?ex=69bdb257&is=69bc60d7&hm=c4e0226342d6a4160bfaf3c8693e12a0c95bf10981889fa8e1fef08b27a5687a&
+
+
+[3/29/2022 1:47 AM] the_ressen
+:atpGasm:
+
+
+[3/29/2022 1:48 AM] abovehuman_
+somebody make a black screen
+
+
+[3/29/2022 1:49 AM] thei3arracuda
+Okay I really need a tutorial for good export settings for videos
+
+
+[3/29/2022 1:49 AM] thei3arracuda
+Imma wait
+
+
+[3/29/2022 1:49 AM] thei3arracuda
+Maybe someone that knows more about video editing than me can make one at some point
+
+
+[3/29/2022 1:50 AM] thei3arracuda
+my videos look like absolute ass
+
+
+[3/29/2022 1:52 AM] the_ressen
+funny thing is a black screen usm mod for all usm files can free 25 GB from your hard drive
+
+
+[3/29/2022 1:53 AM] abovehuman_
+yeah i kinda figured itd do that..didnt know it was that much tho
+
+
+[3/29/2022 1:53 AM] the_ressen
+yea
+
+
+[3/29/2022 3:07 AM] yeoldusi
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958306311362199572/unknown.png?ex=69bdc50d&is=69bc738d&hm=7fd7cb3ea38c538f6ab019560e7fff832428cd52a2bd988ffc2d1bba1b8b72d0&
+
+
+[3/29/2022 3:07 AM] yeoldusi
+You have to wait a little longer, right?
+
+
+[3/29/2022 3:09 AM] yeoldusi
+When the original file is created, is it finished without waiting any longer??
+
+
+[3/29/2022 3:12 AM] yeoldusi
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958307711928381471/20220329191232_1.jpg?ex=69bdc65b&is=69bc74db&hm=7964f6f56158c20da4874a5ab9180798d6824d0a65d87a4cc1c6d847b2e5cf0c&
+
+
+[3/29/2022 3:12 AM] yeoldusi
+someone help me
+
+
+[3/29/2022 3:13 AM] yeoldusi
+:l3:
+
+
+[3/29/2022 3:14 AM] the_ressen
+yep... it seems to finish it quickly
+
+
+[3/29/2022 3:14 AM] the_ressen
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958308212405338123/blank240p.usm?ex=69bdc6d2&is=69bc7552&hm=1cb3b491b1555951c986b70c9d951ab84b95682ed3640369942d44d62d77c26e&
+
+
+[3/29/2022 3:14 AM] the_ressen
+for anyone interested here comes a blank working usm file
+
+
+[3/29/2022 3:15 AM] the_ressen
+its' nice to shrink movies folder usm files and save some space :kek:
+
+
+[3/29/2022 3:39 AM] yeoldusi
+Success but something went wrong
+The screen freezes after playing for about 5 seconds.
+What is the reason??
+
+
+[3/29/2022 4:03 AM] leakegg
+:HaradaNice:
+
+
+[3/29/2022 5:06 AM] sonny4546
+https://imgur.com/a/HCOROXq
+
+{Embed}
+https://imgur.com/a/HCOROXq
+https://images-ext-1.discordapp.net/external/z9xUdwfzA4NQlSAGCdgV2Z4E8Xjls9z-QU-YiaGSZlg/https/i.imgur.com/JhbDqZOh.jpg
+
+
+[3/29/2022 5:06 AM] sonny4546
+whatchu guys think?
+
+
+[3/29/2022 5:06 AM] ultraboy.
+looks sick
+
+
+[3/29/2022 5:06 AM] sonny4546
+I only had the original pic so I had to do the effects myself
+
+
+[3/29/2022 5:06 AM] ultraboy.
+Now make chloe ones
+
+
+[3/29/2022 5:07 AM] sonny4546
+:FeelsHeiMan:
+
+
+[3/29/2022 5:07 AM] ultraboy.
+plz,i have requested for 3 years
+
+
+[3/29/2022 5:07 AM] sonny4546
+🥺
+
+
+[3/29/2022 5:07 AM] ultraboy.
+🥺
+
+
+[3/29/2022 5:18 AM] yeoldusi
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958339361680805938/55987fb922ed45d6.mp4?ex=69bd3b14&is=69bbe994&hm=1c2422f247de97944ab68582ff40fd113f9eed59a6b23a0140844123b2642584&
+
+{Reactions}
+😂 👀
+
+[3/29/2022 5:18 AM] yeoldusi
+https://youtu.be/Jh4QFaPmdss
+
+
+[3/29/2022 5:18 AM] yeoldusi
+Thanks Bro, the proportion of the main menu screen has changed completely without changing.
+
+
+[3/29/2022 5:20 AM] ultraboy.
+Wait
+
+
+[3/29/2022 5:20 AM] ultraboy.
+theres audio?
+
+
+[3/29/2022 5:21 AM] sonny4546
+Yeah
+
+
+[3/29/2022 5:21 AM] sonny4546
+You can add audio to the usm
+
+
+[3/29/2022 5:22 AM] sonny4546
+But the sound files inside the paks are gonna overlap
+
+
+[3/29/2022 5:23 AM] sonny4546
+Also... I don't get it
+
+
+[3/29/2022 5:43 AM] thei3arracuda
+I gave up
+
+
+[3/29/2022 5:43 AM] thei3arracuda
+I have laggy videos and glitching all the way through
+
+
+[3/29/2022 5:44 AM] thei3arracuda
+Please lord Saiki consider making a tutorial at some point ❤️
+
+
+[3/29/2022 5:56 AM] leakegg (pinned)
+https://tekkenmods.com/guide/46/creating-custom-usm-files
+
+{Embed}
+https://tekkenmods.com/guide/46/creating-custom-usm-files
+Creating Custom USM files
+This guide will lead you through the process of creating custom USM files.
+https://images-ext-1.discordapp.net/external/tCByNkDkLZzSB2cLWTj1A6uEwSBgJ-hN5mgZRodO6Ec/https/tekkenmods.com/user-content/3/posts/46/thumbnails/0ae92f527fe8a1d0-960x540.jpg
+
+{Reactions}
+atpGasm
+
+[3/29/2022 5:56 AM] leakegg
+There's the tutorial
+
+
+[3/29/2022 5:56 AM] thei3arracuda
+Yeah I have read it.
+
+
+[3/29/2022 5:57 AM] thei3arracuda
+I mean a tutorial for rendering out videos correctly so they work flawlessly in game.
+
+
+[3/29/2022 5:58 AM] leakegg
+You just have to tweek your video output I guess. A bit of trial and error.
+
+
+[3/29/2022 5:59 AM] thei3arracuda
+I did that for hours. No progress.
+
+
+[3/29/2022 6:00 AM] leakegg
+🤷‍♂️
+
+
+[3/29/2022 6:02 AM] thei3arracuda
+I don't even know which program is best for it.
+
+
+[3/29/2022 6:02 AM] thei3arracuda
+I have absolutely no clue when it comes to video production.
+
+
+[3/29/2022 6:04 AM] leakegg
+🤷‍♂️
+
+
+[3/29/2022 6:09 AM] sonny4546
+It's pretty simple, you just need your mp4 with the same resolution as 1920x2160. For me I used ffmpeg as a converter from mp4 to avi, The codec for the avi should be mpeg 4 or else the scaleform will fail to encode it. You can find the command for ffmpeg on mp4 to avi conversion by searching it yourself. But If you can wait I can send the command here tomorrow.
+
+
+[3/29/2022 8:58 AM] koenji
+pretty badass
+
+
+[3/29/2022 5:31 PM] sonny4546
+Thanks!
+
+
+[3/29/2022 5:32 PM] sonny4546 (pinned)
+@TheI3arracuda here's the command
+```ffmpeg -i customusmdirectory.mp4 -c:v mpeg4 -q:v 3 customusmoutput.avi```
+
+You can change the quality by changing the number next to -q:v 1 is the smallest which is highest quality. I'm still searching around how to get best quality for avi
+
+
+[3/30/2022 12:35 AM] the_ressen
+I wonder how to merge vertically two 1080p videos to make a 2160p video...
+
+
+[3/30/2022 12:55 AM] a5tronomy
+You just stack them
+
+
+[3/30/2022 12:56 AM] a5tronomy
+Width stays 1920
+
+
+[3/30/2022 12:59 AM] the_ressen
+I see... the funny thing is how the main menu works... I forgot to mention that it was for main menu videos
+
+
+[3/30/2022 1:01 AM] a5tronomy
+I figured that you were referring to the main menu
+
+
+[3/30/2022 1:01 AM] the_ressen
+noice... because those video have two videos inside the usm file:
+one on top, when you hold a selection (i.e. quit game dialog) and screen is transitioning to another screen
+one on bottom that shows when you don't touch anything
+
+
+[3/30/2022 1:02 AM] a5tronomy
+Yeah, they added that with season 3 or 4, cant remember
+
+
+[3/30/2022 1:02 AM] the_ressen
+so we can make some variation to give a fresh look when transitioning the video
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958637400001740840/Clipboard30.jpg?ex=69bda7e6&is=69bc5666&hm=719f837e53ae17545a44c5eb3f1059dcae45f21a5bb333fba82823c5df5e39c6&
+
+
+[3/30/2022 1:03 AM] the_ressen
+or simply keep the same visual
+
+
+[3/30/2022 1:03 AM] a5tronomy
+yeah we can
+
+
+[3/30/2022 1:03 AM] the_ressen
+that's cool
+
+
+[3/30/2022 1:03 AM] a5tronomy
+It's a neat trick they used
+
+
+[3/30/2022 1:04 AM] a5tronomy
+The reason why it wasnt like that before was that they had these elements in the flash file
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/958637739966877716/unknown.png?ex=69bda837&is=69bc56b7&hm=174521fd37e9280af0fc38dd46adb9de88391b7dad328f3d8f226b778c3f4ee9&
+
+{Reactions}
+🤔
+
+[3/30/2022 1:04 AM] the_ressen
+so it explains why simple usm swaps makes video stretched in main menu lmao
+
+
+[3/30/2022 1:04 AM] a5tronomy
+So there was no need for a second video layer
+
+
+[3/30/2022 1:04 AM] a5tronomy
+I explained this in the past already tho
+
+
+[3/30/2022 1:05 AM] the_ressen
+maybe I was not here, I can't remind now
+
+
+[3/30/2022 1:07 AM] a5tronomy
+btw we will add the USM classes to the tekkengame project
+
+{Reactions}
+👀
+
+[3/30/2022 1:08 AM] a5tronomy
+ManaComponentTexture to be exact
+
+
+[3/30/2022 1:08 AM] a5tronomy
+```[
+  {
+    "Type": "ManaComponentTexture",
+    "Name": "MainMenuCS_00_U",
+    "Outer": "MainMenuCS_00",
+    "Properties": {
+      "SizeX": 960,
+      "SizeY": 1080,
+      "ComponentType": "Texture_U",
+      "SRGB": false,
+      "bNoTiling": true
+    }
+  },
+  {
+    "Type": "ManaComponentTexture",
+    "Name": "MainMenuCS_00_V",
+    "Outer": "MainMenuCS_00",
+    "Properties": {
+      "SizeX": 960,
+      "SizeY": 1080,
+      "ComponentType": "Texture_V",
+      "SRGB": false,
+      "bNoTiling": true
+    }
+  },
+  {
+    "Type": "ManaComponentTexture",
+    "Name": "MainMenuCS_00_Y",
+    "Outer": "MainMenuCS_00",
+    "Properties": {
+      "SizeX": 1920,
+      "SizeY": 2160,
+      "SRGB": false,
+      "bNoTiling": true
+    }
+  },
+  {
+    "Type": "ManaTexture",
+    "Name": "MainMenuCS_00",
+    "Properties": {
+      "MovieFilePath": "Ui/MainMenuCS_00.usm",
+      "VideoTrackInfo": [
+        {
+          "TextureDimension": {
+            "X": 1920,
+            "Y": 2160
+          },
+          "DisplayDimension": {
+            "X": 1920,
+            "Y": 2160
+          },
+          "FrameRate": 30.000002,
+          "TotalFrames": 502,
+          "bIsAlphaMovie": false
+        }
+      ],
+      "bRenderToTexture": true,
+      "ComponentTextures": [
+        {
+          "ObjectName": "ManaComponentTexture MainMenuCS_00:MainMenuCS_00_Y",
+          "ObjectPath": "TekkenGame/Content/Movies/Ui/MainMenuCS_00.2"
+        },
+        {
+          "ObjectName": "ManaComponentTexture MainMenuCS_00:MainMenuCS_00_U",
+          "ObjectPath": "TekkenGame/Content/Movies/Ui/MainMenuCS_00.0"
+        },
+        {
+          "ObjectName": "ManaComponentTexture MainMenuCS_00:MainMenuCS_00_V",
+          "ObjectPath": "TekkenGame/Content/Movies/Ui/MainMenuCS_00.1"
+        }
+      ],
+      "LightingGuid": "C9F49EF7-4A561D0F-908D15BC-34374329"
+    }
+  }
+]```
+
+
+[3/30/2022 1:09 AM] a5tronomy
+It will allow us to have a custom usm path (example from above: "MovieFilePath": "Ui/MainMenuCS_00.usm")
+
+
+[3/30/2022 1:09 AM] a5tronomy
+That way, we should be able to put USMs in the ~mods folder
+
+
+[3/30/2022 1:10 AM] the_ressen
+:LawPog: man
+
+
+[3/30/2022 1:10 AM] the_ressen
+pretty neat
+
+
+[3/31/2022 1:10 AM] the_ressen
+now my T7 Movies folder is lighter than ever
+
+
+[3/31/2022 1:10 AM] the_ressen
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/959001713199681536/unknown.png?ex=69bda9b1&is=69bc5831&hm=d98953a474d7f3f3f3f8bc8989203f539f78dd50f0ba705f6405476d20fd1263&
+
+
+[4/11/2022 5:41 AM] cddtreborn
+Pinned a message.
+
+
+[4/11/2022 5:42 AM] cddtreborn
+Pinned a message.
+
+
+[4/15/2022 8:06 AM] my.narco
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/964542197330509936/Tekken_7_2022.04.16_-_00.00.14.02.DVR.mp4_20220416_000327.mp4?ex=69bd626c&is=69bc10ec&hm=6c1a638a20e95bedc089a6876413012b810d88d528e3ca59a0e56a3ad7c07ec6&
+
+
+[4/15/2022 8:06 AM] my.narco
+:icon_6:
+
+
+[4/15/2022 12:37 PM] hungarian
+can't shazam the song, what is it?
+
+
+[4/15/2022 11:21 PM] sonny4546 (pinned)
+Uncompressed avi (rawvideo codec) gives better quality when made into usm. I still don't know how to make it work using ffmpeg but Adobe Media Encoder works really well making it.
+
+
+[4/16/2022 9:59 PM] lupinthe_4th
+Anyone know if there is a mod to hide the DLC news/add on the main menu???
+
+
+[4/17/2022 4:05 PM] rxdcodx
+Someone know why this shit is happening?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/965387591438463016/unknown.png?ex=69bdd2c1&is=69bc8141&hm=33c09de44a6a0fe50add4d224a9080820facb25fcdf69ce4c8caa5385d3c3c59&
+
+
+[4/17/2022 4:07 PM] a5tronomy
+The main menu usm is 1920x2160
+
+
+[4/17/2022 4:09 PM] rxdcodx
+not 1920x1080? okaaaaay, thank you
+
+
+[4/17/2022 4:10 PM] a5tronomy
+nah because its double layered
+
+
+[4/17/2022 4:10 PM] rxdcodx
+Is it okay to use that resize or i need to change resolution only in video editor?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/965388885846802472/unknown.png?ex=69bdd3f6&is=69bc8276&hm=f038ac27f8e0ff6266802d5ab5dbb884c965b18f9a5806573b46a35329b81280&
+
+
+[4/17/2022 4:10 PM] a5tronomy
+you need to literally use two layers
+
+
+[4/17/2022 4:11 PM] a5tronomy
+let me illustrate it for you
+
+
+[4/17/2022 4:11 PM] rxdcodx
+I'm watching closely
+
+
+[4/17/2022 4:14 PM] a5tronomy
+https://streamable.com/15wm4l
+
+{Embed}
+https://streamable.com/15wm4l
+MainMenuCS_00
+https://images-ext-1.discordapp.net/external/rwOev0XsMVf3M2GC4y6N1edjIlljsZMj_RIMeEsep2E/%3FExpires%3D1650496440%26Signature%3DSpqGoWk2ts5Cij8Pyjttx--D5W4fdjmbsa6L0ncaLITxZbJcc7pCPlphGIVpwooZYxBSGE0JPWgXqAXsobmpLRMnHkLk9bUJgUmNwJPSPKy-4l99zSODa4yKeY08tQjjM4kURxwkEFdQ1Ew9YoIef0egu4dKnLOeWqCxScNatke0oy-WsCMzDIzrZpCO6vi1E29z0GP323y0KGBh0IG3~yZG4Fb-AVuc6Zho-SplMb~gJQnlqvDUBDj29dVW16Z59qGCbkUhhsh-MObRQpjKdhfNtmhmzJgkE~JI3ZEj7bKaRvlaRnZ-ngWx6m1wlI8syubLAERkwaYfiD5~huC7nQ__%26Key-Pair-Id%3DAPKAIEYUVEN4EVB2OKEQ/https/cdn-cf-east.streamable.com/image/15wm4l.jpg
+
+
+[4/17/2022 4:14 PM] a5tronomy
+They have two layers for the menu background
+
+
+[4/17/2022 4:14 PM] a5tronomy
+The upper one is the clean one while the lower one has the blurry background element
+
+
+[4/17/2022 4:15 PM] rxdcodx
+yep
+
+
+[4/17/2022 4:15 PM] a5tronomy
+so just replicate that setup in your video editor of choice
+
+
+[4/17/2022 4:17 PM] rxdcodx
+okay, thank you
+
+
+[4/17/2022 4:26 PM] rxdcodx
+@a5tronomy is it okay if i will create usm with 60 fps? Or only default settings?
+
+
+[4/17/2022 4:34 PM] a5tronomy
+yea
+
+
+[4/17/2022 5:09 PM] rxdcodx
+@a5tronomy thank you again, need practice to draw figures in video editor
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/965403751299055636/unknown.png?ex=69bd390e&is=69bbe78e&hm=6b6cc2caadc0a36576387042f5e560a373b458abe3c89881beb6c8b036d6b913&
+
+
+[4/17/2022 5:10 PM] a5tronomy
+np
+
+
+[4/18/2022 1:34 AM] rxdcodx
+https://youtu.be/pEYyrm3VldE main menu uses 2 layers , what about other movies? For online and char selection screen
+
+{Embed}
+Pyrok1nez1z
+https://www.youtube.com/watch?v=pEYyrm3VldE
+тест
+https://images-ext-1.discordapp.net/external/EWj26r3pYerslRDQgvYGjQCIDtCDK-ueDxNWsTMfsMg/https/i.ytimg.com/vi/pEYyrm3VldE/sddefault.jpg
+
+
+[4/18/2022 4:37 AM] rxdcodx
+someone know how to edit selected option light? https://youtu.be/wfa5BhA0To8
+
+{Embed}
+Pyrok1nez1z
+https://www.youtube.com/watch?v=wfa5BhA0To8
+test v2
+https://images-ext-1.discordapp.net/external/HWnq7xf287gYn3cCXQMlHgKCzs9tYiE0QWOyKYGYURU/https/i.ytimg.com/vi/wfa5BhA0To8/maxresdefault.jpg
+
+
+[4/18/2022 7:45 AM] rxdcodx
+What is name of usm on that screen?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/965624094991200347/unknown.png?ex=69bd5d84&is=69bc0c04&hm=89c92c679b061c27f06398d0d1d6870ef6d3a42f498247b369b5b6ebf85e8312&
+
+
+[4/18/2022 2:27 PM] kiss1337
+do custom USM go into the ~mods folder ?
+
+
+[4/18/2022 4:25 PM] kiss1337
+nvm found it
+
+
+[4/18/2022 4:34 PM] sonny4546
+MainMenu_loop.usm
+
+
+[4/20/2022 6:25 AM] rxdcodx
+thank you
+
+
+[4/20/2022 6:26 AM] rxdcodx
+Anybody knows where i can found USM for special cuscene with Kuni on Vermilion Gates?
+
+
+[4/20/2022 6:31 AM] a5tronomy
+Theres none
+
+
+[4/22/2022 3:24 AM] dennisstanistan
+Pinned a message.
+
+
+[5/15/2022 6:50 AM] rxdcodx
+why do some long duration videos have a black screen when restarting in the main menu? And the video is 5 frames long - no? What is the rule?
+
+
+[6/2/2022 5:17 AM] u.k.y
+Hi~ How can I extract .usm video to .avi or .mp4? I need the Yoshimitsu's bowl vision  vid :/
+
+
+[6/2/2022 5:58 AM] belbe
+I make videos with geforce experience and edit them with avidemux.
+
+
+[6/2/2022 5:59 AM] u.k.y
+I thought to do it but it doesn't work with that
+
+
+[6/2/2022 5:59 AM] u.k.y
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/981905018343018566/Screenshot_175.png?ex=69bd44cf&is=69bbf34f&hm=854c3c917bd2e93390d2d97802c3608971a74ab9fd879565e3f4edb1649e437d&
+
+
+[6/2/2022 6:00 AM] u.k.y
+See the video is like png trasparent so I cannot record it from any scene (the original scene is when you play tekken bowl)
+
+
+[6/2/2022 6:05 AM] belbe
+You could use nvidia's control panel to reset your monitor resolution.
+
+
+[6/2/2022 6:06 AM] belbe
+I feel like I couldn't do it if I played with the resolution from the windows system.
+
+
+[6/2/2022 6:06 AM] a5tronomy
+https://discordapp.com/channels/463113467738456067/729626975303630848/827874351465627669
+
+
+[6/2/2022 6:06 AM] a5tronomy
+Here you go
+
+
+[6/2/2022 6:22 AM] u.k.y
+It's not that, in game you never have the video alone, it's above another stuff. But ty
+
+
+[6/2/2022 6:23 AM] u.k.y
+Thank you so much
+
+
+[6/2/2022 8:02 AM] u.k.y
+I'm sorry to bother you again, but the files came in .m2v and Idk how to do it cause Vegas doesn't read this extension ;_;
+
+
+[6/2/2022 8:02 AM] u.k.y
+I tried to convert them in .avi or .mp4 but vegas won't play them
+
+
+[6/2/2022 8:04 AM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/981936475287486474/unknown.png?ex=69bd621b&is=69bc109b&hm=bffdb2ae130be1b6146afe2d4dc44aa54cbfe46a4ac1892fca1f8134e0208a71&
+
+
+[6/2/2022 8:05 AM] a5tronomy
+It outputs it as mp4 tho?
+
+
+[6/2/2022 8:07 AM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/981937021239033856/unknown.png?ex=69bd629d&is=69bc111d&hm=947394903b173f796365b32dc58c9806d80845228060ffae32a763b288a14176&
+
+
+[6/2/2022 8:07 AM] a5tronomy
+Same story with the ones you want to convert
+
+
+[6/2/2022 8:07 AM] u.k.y
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/981937105070612580/unknown.png?ex=69bd62b1&is=69bc1131&hm=1bfcb96cec240b4500fd27baf0ab60ad864309e22ccedbdcc714d01a6d68ca6f&
+
+
+[6/2/2022 8:07 AM] u.k.y
+it came like that
+
+
+[6/2/2022 8:07 AM] a5tronomy
+did the console close itself or did you close it manually
+
+
+[6/2/2022 8:08 AM] u.k.y
+maybe cause I overwrite one time the name?
+
+
+[6/2/2022 8:08 AM] a5tronomy
+that shouldnt be the issue, but regardless
+
+
+[6/2/2022 8:08 AM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/981937387984789534/BWL_HUD_MOVIE_YOS.7z?ex=69bd62f4&is=69bc1174&hm=fef729f512a9a809e366a36d3150f5b33d8cf612183cc123ed72d59113047515&
+
+{Reactions}
+🌹
+
+[6/2/2022 8:08 AM] a5tronomy
+heres what youre looking for
+
+
+[6/2/2022 8:08 AM] a5tronomy
+simpler to just send it to you if you only need these two files
+
+
+[6/2/2022 8:09 AM] u.k.y
+ohhhh thank youuu ❤️
+
+
+[6/2/2022 8:10 AM] a5tronomy
+np
+
+
+[6/21/2022 3:14 AM] sage72
+hey guys is it possible to remove ue4 and criware intro at the start of the game?
+
+
+[6/21/2022 3:30 AM] sonny4546
+Depends cuz they don't play from a usm most likely a texture afaik
+
+
+[6/21/2022 3:31 AM] patima.exe
+Its textures
+
+
+[6/21/2022 3:33 AM] sonny4546
+Ty for confirmation as I was not sure lol I haven't checked yet
+
+
+[6/21/2022 3:40 AM] patima.exe
+Yw
+
+
+[6/21/2022 8:18 AM] sage72
+if it's just textures, that probably means that even if i do find the files and delete em, a black screen will appear instead and istill have to wait as much
+
+
+[6/21/2022 8:18 AM] sage72
+idk... just speculation
+
+
+[6/21/2022 8:38 AM] patima.exe
+I don't think you could delete it
+
+{Reactions}
+👍
+
+[6/21/2022 8:38 AM] patima.exe
+I don't think you could delete it
+
+
+[6/21/2022 8:39 AM] patima.exe
+You can only change it afaik
+
+
+[7/9/2022 10:11 PM] dupku
+i have a similar problem, how can i change the install location please?
+
+
+[7/9/2022 10:12 PM] dupku
+I'm reading old chat here for a while trying to get, I used the tutorial but nothing works aaaaa
+
+
+[7/9/2022 10:12 PM] dupku
+i only get black screen like that :/
+
+
+[7/10/2022 12:06 AM] dupku
+i solved, what I was doing wrong is that I didn't install python in the same folder as Tekken_7_USM_Encryption, i'm dumb
+
+
+[7/10/2022 12:07 AM] dupku
+maybe it wasn't said in the tutorial because it's obvious :atpCap:
+
+
+[7/10/2022 10:02 AM] cddtreborn
+Do usms just auto play on repeat?
+
+
+[7/10/2022 4:47 PM] sonny4546
+Yeah
+
+
+[7/25/2022 10:28 PM] asura_remil
+Does anyone know how to create the Makuai_Start.usm file? I'd really appreciate it if you could let me know.
+
+
+[7/26/2022 12:53 AM] a5tronomy
+I assume you mean how to create .usm files in general?
+
+
+[7/30/2022 2:12 PM] careface
+whats the trick to always force the heihachi screen and get rid of the dlc crap?
+
+
+[7/30/2022 3:39 PM] razorrzr
+replace all usm to hei one
+
+{Reactions}
+atpCap
+
+[7/30/2022 4:30 PM] sonny4546
+https://www.deviantart.com/9876789/art/TK7-Tutorial-MAIN-MENU-MOVIE-disable-v4-0-813264293
+
+
+[7/30/2022 4:30 PM] sonny4546
+Should help you with what you want
+
+
+[7/30/2022 4:30 PM] sonny4546
+Just some simple usm swaps
+
+
+[7/31/2022 7:46 AM] careface
+thank you! exactly what I needed
+
+
+[8/4/2022 4:53 PM] elizamain69
+what is the side select background usm called?
+
+
+[8/4/2022 9:16 PM] elizamain69
+How long does the usm encryption usually take?
+
+
+[8/4/2022 9:16 PM] elizamain69
+I can't tell if mine is frozen or just taking a long time
+
+
+[8/5/2022 2:03 AM] sonny4546
+The bigger the file size the longer it takes
+
+
+[8/5/2022 8:57 AM] elizamain69
+Does it take hours usually?
+
+
+[8/5/2022 9:28 AM] elizamain69
+There is a notepad window that opens whenever I start the encryption and I don't know if it wants me to do something with it or not
+
+
+[8/5/2022 5:17 PM] careface
+I made recently a 1.30min usm vid and only took a couple minutes of encryption (but it started from a mp4 around 100mb, unless you rendered directly to avi which could be a huge file, probably could take a while, its my guess)
+
+
+[8/6/2022 9:43 AM] elizamain69
+Mine must not be working
+
+
+[8/6/2022 9:43 AM] elizamain69
+I made a small file size to test and I was waiting all day and had to turn it off so I could sleep
+
+
+[8/6/2022 9:44 AM] elizamain69
+is there a step I'm missing?
+
+
+[8/25/2022 1:52 AM] cantclosevim
+a
+
+
+[8/25/2022 2:39 AM] sircheeseburgur
+big
+
+
+[8/27/2022 8:24 AM] mahrlx
+@Sonny sorry for pinging
+is this normal? :pepeehm:
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1013106836133658724/unknown.png?ex=69bd66c4&is=69bc1544&hm=a6bdaeee834dc0ad442fc5909aa5c1f0bc7bc18db27cbd0573c3bf119aa32881&
+
+
+[8/27/2022 8:25 AM] mahrlx
+I cant even play it in vlc
+
+
+[8/27/2022 8:25 AM] mahrlx
+or its taking forever idk
+
+
+[8/27/2022 11:56 AM] kulaggin
+https://cdn.discordapp.com/emojis/1003554999948816444.webp?size=48&quality=lossless
+
+{Embed}
+https://cdn.discordapp.com/emojis/1003554999948816444.webp?size=48&quality=lossless
+https://images-ext-1.discordapp.net/external/ddjCeUgnv6tULHdMCyMhQrJl_SbwdB4vnCnp0QTnn-Y/%3Fsize%3D48%26quality%3Dlossless/https/cdn.discordapp.com/emojis/1003554999948816444.webp
+
+
+[8/27/2022 11:56 AM] kulaggin
+What did you record it with? Some uncompressed shit
+
+
+[8/27/2022 11:56 AM] kulaggin
+MSI?
+
+
+[8/27/2022 12:23 PM] mahrlx
+Obs, then edited it with daVinchi resolve
+
+
+[8/27/2022 12:23 PM] mahrlx
+I kinda scraped the whole thing for now since it's so low res it will look so bad in game
+
+
+[8/27/2022 12:24 PM] mahrlx
+Trying to upscale the ingame menu textures in pcsx2 and yea it's not going too well :")
+
+
+[8/27/2022 12:25 PM] mahrlx
+I'm trying to turn T5 main menu background video into usm btw
+
+
+[8/27/2022 3:43 PM] sonny4546
+Normal since it's uncompressed avi... If you exported the avi from davinci for some reason it won't work when creating usm. My method is exporting the video as quicktime(mov) h264 on davinci and then converting it from mov to avi(uncompressed) on adobe media converter.
+
+
+[8/27/2022 3:43 PM] sonny4546
+I don't know any other media converter programs that work though the scaleform encoder is really picky
+
+
+[8/27/2022 3:46 PM] sonny4546
+You can use the ffmpeg command pinned here that I used before I got adobe media converter.
+Tho quality isn't that good
+
+
+[8/27/2022 3:53 PM] mahrlx
+yea this is way more acceptable xd
+(I edited the video to be shorter but yea)
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1013219829857128488/unknown.png?ex=69bdd000&is=69bc7e80&hm=1f79ce7a5045859c72b7fd030c15f2ead1533ba98342fd51c6bc0d403aed5e90&
+
+
+[8/27/2022 3:54 PM] mahrlx
+will give it a try, it's tekken 5 quality anyways :")
+
+
+[8/27/2022 3:54 PM] mahrlx
+thanks Saiki!
+
+
+[8/27/2022 3:55 PM] sonny4546
+:HaradaNice:
+
+
+[8/27/2022 3:57 PM] mahrlx
+one thing tho, if im gonna use ffmpeg its gonna be from mp4 to avi or mov to avi?
+
+
+[8/27/2022 3:58 PM] sonny4546
+Mov to avi you can just change the mp4 from the command
+
+
+[8/27/2022 3:58 PM] sonny4546
+I just put mp4 as a placeholder
+
+
+[8/27/2022 3:58 PM] mahrlx
+alright gotcha :HaradaNice:
+
+
+[8/27/2022 4:49 PM] mahrlx
+Usm shows as black in game 😦
+
+
+[8/27/2022 5:06 PM] sonny4546
+Did you encrypt it?
+
+
+[8/27/2022 5:06 PM] mahrlx
+Uhhh
+
+
+[8/27/2022 5:06 PM] mahrlx
+No i didn't
+
+
+[8/27/2022 5:07 PM] mahrlx
+Where do i do that step :pepeehm:
+
+
+[8/27/2022 5:07 PM] sonny4546
+:hah:
+
+
+[8/27/2022 5:07 PM] sonny4546
+After creatimg the usm
+
+
+[8/27/2022 5:08 PM] sonny4546
+You throw it to the encryption batch file
+
+
+[8/27/2022 5:08 PM] sonny4546
+https://tekkenmods.com/guide/45/encryption-of-usm-files
+
+{Embed}
+https://tekkenmods.com/guide/45/encryption-of-usm-files
+Encryption Of USM Files
+This guide will lead you through the process of encrypting (custom) USM files.
+https://images-ext-1.discordapp.net/external/FYh-p0a7CRNTISLfpG0WnBPA4FnH3x9JEna4xBa9UDM/https/tekkenmods.com/user-content/3/posts/45/thumbnails/a1e51d9109110d7f-960x540.jpg
+
+
+[8/27/2022 5:11 PM] mahrlx
+Ahhh alright I'll try it again in a bit
+
+
+[9/21/2022 3:47 AM] minemanmicky
+I tried encrypting my usm file but got this error message is there something I placed incorrectly?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1022096659670372412/unknown.png?ex=69bdce71&is=69bc7cf1&hm=e1a788dc90d05626f5cbeb939ec5e78f8d1c1675dfeba67c8d2882b77e56f4d9&
+
+
+[9/21/2022 7:26 AM] thereapertempmail6282
+https://tekkenmods.com/mod/2003/tekken-7-vanilla-get-ready-next-battle-mod-usm
+
+{Embed}
+https://tekkenmods.com/mod/2003/tekken-7-vanilla-get-ready-next-battle-mod-usm
+Tekken 7 Vanilla Get Ready Next Battle Mod (Usm)
+Tekken 7 Vanilla Get Ready Next Battle Mod (Usm) Instructions Extract Zip File Paste zip content in E:\Games\Steam\steamapps\common\TEKKEN 7\TekkenGame\Content\Movies\Ui Note Don't forget to make backup of original files If you use my Mod...
+https://images-ext-1.discordapp.net/external/XqTMfxhX1y-Wu5bINBMQ9BTToZelONyE5NJ74eHVqoM/https/tekkenmods.com/user-content/12027/mods/2003/thumbnails/6b2dbb7f6873daea-640x512.jpg
+
+
+[9/21/2022 7:26 AM] thereapertempmail6282
+i cant post in Releases channel
+
+
+[9/21/2022 7:26 AM] thereapertempmail6282
+so dont blame me
+
+
+[9/21/2022 7:35 AM] leakegg
+@TheReaperTempMail Try now
+
+
+[9/21/2022 7:35 AM] thereapertempmail6282
+ok
+
+
+[9/21/2022 10:47 AM] parodyyy2
+@TheReaperTempMail I downloaded your mod and made a copy of the oringinal files. When using your mod files for the Tekken 7 vanila Get ready for the next battle is not showing. Instead it stills shows the default tekken 7 way
+
+
+[9/21/2022 10:48 AM] parodyyy2
+i dont think its your fault. i also see that the tekkenmods website is also not working properly right now
+
+
+[9/21/2022 5:52 PM] minemanmicky
+Is there a video tutorial on encrypting usm files? I tried following the guide on the tekken mods site and looking at the original WannaCRI library but I'm still running into the same errors
+
+
+[9/22/2022 1:47 AM] thereapertempmail6282
+hmm...ill send a video here on how to install mod
+
+
+[9/28/2022 7:45 AM] iettasangu
+hello everyone, I wanted to ask you something, can you help me put this black background in my VS screen?   (sorry, maybe it's not even the right section to ask)
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1024693446813949982/photo_2019-09-08_17-43-37.jpg?ex=69bd5da3&is=69bc0c23&hm=512302ec0d730509748e36c0c6a9b81ba808d9a9480b5769d9093a5387d2edf7&
+
+
+[9/28/2022 3:39 PM] sircheeseburgur
+https://tekkenmods.com/mod/1776/fast-stage-loading
+
+{Embed}
+https://tekkenmods.com/mod/1776/fast-stage-loading
+Fast Stage Loading
+made by GODLIKE99KINGZ. Speeds up Loading times Discord: discord.gg/86wYCmz
+https://images-ext-1.discordapp.net/external/jEpJGWWQZxxWN1EDffHtdWMIBdksBHB_zSOKi0Izi_I/https/tekkenmods.com/user-content/18950/mods/1776/thumbnails/865f69e7693ee6da-960x540.jpg
+
+{Reactions}
+HaradaNice
+
+[9/28/2022 5:29 PM] iettasangu
+Thank's my friend
+
+
+[9/28/2022 6:05 PM] iettasangu
+one more thing, Do you know the name of the file inside the UI folder of the side select screen background?
+
+
+[9/28/2022 6:07 PM] sircheeseburgur
+no idk much of anything about usm stuff
+
+
+[9/28/2022 6:26 PM] iettasangu
+ok, it doesn't matter, thanks again
+
+
+[11/25/2022 7:13 AM] patima.exe
+Can the "press start" section be modded?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1045718955194593330/msedge_mijA2r6gUr.png?ex=69bd642b&is=69bc12ab&hm=fbc512efb7cce9ef5067d4d0276fd9c9ffc4fc6dfb443e93cd87c2fad174ace0&
+
+
+[11/25/2022 7:14 AM] patima.exe
+I haven't seen anyone mod this so I'm wondering
+
+
+[11/25/2022 7:33 AM] shunsuikyoraku6208
+Didn’t barracuda do this with his tekken overhaul mod
+
+
+[11/25/2022 7:34 AM] patima.exe
+not sure
+
+
+[11/25/2022 7:35 AM] patima.exe
+i was gone for some time I think after usm modding was out
+
+
+[11/25/2022 7:35 AM] patima.exe
+good to know its possible tho
+
+
+[11/25/2022 7:35 AM] patima.exe
+noice
+
+
+[11/25/2022 7:41 AM] patima.exe
+@Shunsui Kyōraku ah yes
+I also wanted to thank you for telling me about ssd and stuff
+I upgraded (ssd and ram) not too long ago and now my laptop works faster, it takes 1 min to restart (used to be 37 mins)
+thank you very much for opening my eyes on this matter :Dorime::Dorime::Dorime::Dorime:
+
+
+[11/25/2022 7:41 AM] shunsuikyoraku6208
+https://tenor.com/view/my-man-my-man-denzel-my-man-hd-my-man4k-gif-23532550
+
+{Embed}
+https://tenor.com/view/my-man-my-man-denzel-my-man-hd-my-man4k-gif-23532550
+https://images-ext-1.discordapp.net/external/79nhy8nI-yEhxvIbl22UBcoLjdTng6URYZW5Djy6bHw/https/media.tenor.com/lNMyjjSWLYcAAAAD/my-man-my-man-denzel.png
+
+
+[11/25/2022 7:42 AM] shunsuikyoraku6208
+Once you’ve tasted the speed of ssd you aint going back lol
+
+
+[11/25/2022 7:42 AM] shunsuikyoraku6208
+Enjoy!
+
+
+[11/25/2022 7:42 AM] patima.exe
+:pepelove::pepelove::pepelove:
+
+
+[11/25/2022 7:42 AM] shunsuikyoraku6208
+Fresh install or clone?
+
+
+[11/25/2022 7:43 AM] patima.exe
+fresh install
+
+
+[11/25/2022 7:43 AM] shunsuikyoraku6208
+Did you keep the hdd?
+
+
+[11/25/2022 7:43 AM] patima.exe
+yes
+
+
+[11/25/2022 7:43 AM] shunsuikyoraku6208
+Nice. Extra space for stuff
+
+
+[11/25/2022 7:43 AM] patima.exe
+yep, I need that lol
+
+
+[11/25/2022 9:20 AM] patima.exe
+hmmmmmmmmmm, what could have gone wrong?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1045750847990136983/explorer_To07tbvbzB.png?ex=69bd81df&is=69bc305f&hm=255d851fad71d891ba3121bf655445a34553164938d7df086295546d9d50fee9&
+
+
+[11/25/2022 9:24 AM] patima.exe
+the game gets stuck before the "press any button" screen, black screen only
+
+
+[11/25/2022 9:44 AM] patima.exe
+nvm I got it working, quality tho 💀
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1045756943509241977/Untitled_video_-_Made_with_Clipchamp.mp4?ex=69bd878c&is=69bc360c&hm=4bc3298ad3dd5166f95a4f71cb4a135679c255860d86051364e1164a61e1cc59&
+
+
+[11/25/2022 10:28 AM] shunsuikyoraku6208
+Used the max quality switch in FFmpeg?
+
+
+[11/25/2022 10:28 AM] shunsuikyoraku6208
+Is your source file the highest quality possible?
+
+
+[11/25/2022 10:31 AM] patima.exe
+I use shareX to capture stuff, I converted this to AVI online then used it
+I need to check my shareX settings
+
+
+[11/25/2022 10:31 AM] shunsuikyoraku6208
+I’d use obs or shadow play with extremely high bitrate
+
+
+[11/25/2022 10:32 AM] shunsuikyoraku6208
+Minimising quality loss is done by preserving quality until the final render. Done by using stupid bitrates until the final compression
+
+
+[11/25/2022 10:33 AM] patima.exe
+I'll look into these stuff
+
+
+[11/25/2022 10:33 AM] patima.exe
+wanna increase the quality a lil
+
+
+[11/25/2022 10:36 AM] patima.exe
+my settings are like this
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1045770046321999922/ShareX_BvRGLC2cLo.png?ex=69bd93c0&is=69bc4240&hm=d3df6556f5a74fa6a2dee67ebf47521ab4d1c6e1b1629d4e2396fee7042fa67b&
+
+
+[11/25/2022 10:39 AM] shunsuikyoraku6208
+Not familiar with this capture tool, honestly but the crf value is quite high . 14 should be indistinguishable from the original
+
+
+[11/25/2022 10:40 AM] shunsuikyoraku6208
+Also ramp up the audio bitrate since 128 is abit low . Looking at the usm tutorial, you are gonna convert it to wav( a lossless format) so might aswell not crap out on the audio at this point
+
+
+[11/25/2022 10:41 AM] patima.exe
+ah oki
+
+
+[11/25/2022 10:41 AM] shunsuikyoraku6208
+Also is the video abit stuttey?
+
+
+[11/25/2022 10:41 AM] shunsuikyoraku6208
+Wondering if the screen capture is dropping frames? I don’t know  what it’s supposed to look like since I’ve never done any usm but I’m familiar with video encoding
+
+
+[11/25/2022 10:42 AM] patima.exe
+original recording
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1045771462453252117/Untitled_video_-_Made_with_Clipchamp.mp4?ex=69bd9512&is=69bc4392&hm=6b66e6cf6c7e9062af99034e4182eac55ea6d025709b03b4e377e69cd4f14642&
+
+
+[11/25/2022 10:43 AM] patima.exe
+also my screen itself is small, 1366x768
+
+
+[11/25/2022 10:43 AM] patima.exe
+probably why its gonna look really bad
+
+
+[11/25/2022 10:53 AM] shunsuikyoraku6208
+Doesn’t it need to be a certain res the video?
+
+
+[11/25/2022 10:53 AM] shunsuikyoraku6208
+https://discord.com/channels/463113467738456067/945662878097219585/958352102843883550
+
+
+[11/25/2022 10:54 AM] shunsuikyoraku6208
+Out of my depth here so I’ll leave it up to the experts regarding the requirements
+
+
+[11/25/2022 10:56 AM] patima.exe
+I'm unsure
+first time doing all this
+
+
+[11/25/2022 10:56 AM] patima.exe
+I'll keep playing around with it
+
+
+[11/25/2022 10:56 AM] patima.exe
+might learn some stuff
+
+
+[11/25/2022 10:54 PM] sonny4546
+@stoner037 you can try getting pirated adobe media encoder (its morally correct lol but i wont send links) since it can convert higher quality .avi files (you can try playing with ffmpeg settinhs but the highest quality i can get from it is the command pinned here i bet there's much better command but i couldn't get a hold of it) though it ofc results to bigger file size.
+
+
+[11/25/2022 11:00 PM] sonny4546
+Also I couldn't find a command for uncompressed avi (it's recommended for high quality usms based on scaleform website) on ffmpeg and the command here uses mpeg4 codec.. But I'm not really experienced in using ffmpeg yet.
+
+
+[11/26/2022 1:05 PM] patima.exe
+thanks for the advice
+
+
+[11/26/2022 1:06 PM] patima.exe
+I'll see what I can do
+
+
+[11/26/2022 11:30 PM] patima.exe
+I put a random 1920x1080 image with VSDC and it worked
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1046327192394661919/20221126214710_1.jpg?ex=69bda062&is=69bc4ee2&hm=bb1fcd2dbfc4825832b9be26de0a6fa8dc4df91597060c436d480cd3edbe8591&
+
+
+[11/26/2022 11:32 PM] patima.exe
+the original pic
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1046327554304389120/Untitled426_20211212232106.jpg?ex=69bda0b8&is=69bc4f38&hm=449af8278a909643effa0fdec1b6707a02bbf89ee3ac749e29a7f1e62b01143d&
+
+
+[11/26/2022 11:33 PM] patima.exe
+guess I need to play with music
+
+
+[11/26/2022 11:33 PM] patima.exe
+hope its easy lol
+
+
+[11/28/2022 9:21 PM] zeerowiibu
+(not)
+
+
+[11/28/2022 10:57 PM] patima.exe
+:kazwot:
+
+
+[11/30/2022 9:01 AM] vxrhell
+@a5tronomy buddy i wanna know that is it possible to extract usm with sound i wanna show some videos to my friend and also i want to use them in yt so the problem is that if I'm extracting then wav file is also coming
+
+
+[11/30/2022 9:01 AM] vxrhell
+Is there any way to fix it
+
+
+[11/30/2022 9:02 AM] a5tronomy
+?
+
+
+[11/30/2022 9:04 AM] vxrhell
+@a5tronomy i wanna extract videos with sound not separate
+
+
+[11/30/2022 9:05 AM] vxrhell
+I wish there must be a way to make it possible
+
+
+[11/30/2022 9:05 AM] a5tronomy
+Just use a video editing software and render it again
+
+
+[11/30/2022 9:05 AM] vxrhell
+I'm not having any editors on pc
+
+
+[11/30/2022 9:06 AM] vxrhell
+I'll do it on the phone then
+
+
+[11/30/2022 1:51 PM] keyframe.
+Hey. Is there any way to use 60fps videos to replace a 30fps .usm? When I try, the video plays at half speed, as expected.
+
+
+[12/4/2022 5:23 AM] patima.exe
+some lil Leo things
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1048952791219044422/20221204165857_1.jpg?ex=69bd4a6a&is=69bbf8ea&hm=a55d4aa4057464efa2050791c1d4a7777f0ba2bb3520913c4d1b55ef6ec227ca&
+https://cdn.discordapp.com/attachments/945662878097219585/1048952791441359009/20221204170117_1.jpg?ex=69bd4a6a&is=69bbf8ea&hm=03ef96e8f3e958bf3f0568bb4afc672be0bfbdab4e40ac5f78d5bbbf791fc9c2&
+
+
+[12/5/2022 11:28 PM] patima.exe
+uuuuuh so I added sound for the mainmenu usm but it plays both the custom and original soundtrack, am I missing something?
+
+
+[12/5/2022 11:33 PM] patima.exe
+the selected files are the new files (duplicate of MainMenuCS_00)
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1049589389975633980/explorer_W1IbQ3lirm.png?ex=69bda10a&is=69bc4f8a&hm=6f0e614a65d34f12355ff0f24d0d0c08222bd1922e0dbf9aa19c7d3b7734e66a&
+
+
+[12/6/2022 12:37 AM] a5tronomy
+Most ui usms dont include sound and use wwise sound instead
+
+
+[12/6/2022 12:42 AM] patima.exe
+Oooooh
+
+
+[12/6/2022 12:42 AM] patima.exe
+Thanks for the info
+
+
+[12/15/2022 1:48 AM] Deleted User
+tutorial video uplaod
+
+
+[12/15/2022 1:49 AM] Deleted User
+1- Encryption Of USM Files
+2- Creating Custom USM files
+
+
+[12/23/2022 9:39 AM] mahrlx
+which MainMenuCS's is season 4 using?
+
+
+[12/23/2022 9:39 AM] mahrlx
+00 is heihachi one
+
+
+[12/23/2022 9:39 AM] mahrlx
+I believe there are 2 more ye?
+
+
+[12/27/2022 12:24 AM] raynex4135
+what does "usm" mean
+
+
+[12/27/2022 12:25 AM] raynex4135
+i'm new here btw i've also never coded in my life
+
+{Reactions}
+FeelsEddyMan
+
+[12/27/2022 12:37 AM] raynex4135
+nvm apparently it means user submitted mods so sorry for the trouble i just got discord today and i don't know much slang
+
+{Reactions}
+blobcatsweat
+
+[12/27/2022 1:11 AM] sircheeseburgur
+it's the video file type that's used for all of t7's prerendered cutscenes
+
+{Reactions}
+👆
+
+[1/16/2023 4:26 AM] sonny4546
+https://imgur.com/a/HxLhhyu
+
+{Embed}
+https://imgur.com/a/HxLhhyu
+Untitled Album
+https://images-ext-1.discordapp.net/external/YJFM1jXEReZURMRVvHdNMCOMKWatCU6k14_HAyjGFSk/https/i.imgur.com/zbTBTI7h.jpg
+
+
+[1/16/2023 4:27 AM] sonny4546
+does it nearly look like the original? lol
+
+
+[1/16/2023 4:27 AM] sonny4546
+I had to remake the animations and stuff I couldn't get a clean version of the menu
+
+
+[1/16/2023 5:05 AM] shunsuikyoraku6208
+I wonder if ai up scaling could sharpen up the menu
+
+
+[1/16/2023 5:06 AM] shunsuikyoraku6208
+Seen some modders in mass effect do this with cutscene videos
+
+
+[1/16/2023 5:08 AM] shunsuikyoraku6208
+https://youtu.be/ftqBBNP4bIY
+
+{Embed}
+fidel gaming uncensored
+https://www.youtube.com/watch?v=ftqBBNP4bIY
+Tekken 5 Main Menu for 30 minutes
+Review: Pros: Magnificent Fighting Game. Music Plays Infinitely.
+
+Cons: Cant turn off stages you dont like.
+
+Next Video
+
+: pm - : am 
+
+ (Release Date)
+
+Skip Times 
+
+Possible Skip Times 
+
+Be Cool Be Professional. 
+
+1st Time Playthough No Hints or You Will Get Blocked
+
+Game Audio 92 Voice 00
+
+Turn Down Volume To 50% - 80% If Voice Is To Loud Durin...
+https://images-ext-1.discordapp.net/external/4BzrA9nyllbVo0BFZYDGkbfJBF84OE8BR2ZsZgVRp-M/https/i.ytimg.com/vi/ftqBBNP4bIY/maxresdefault.jpg
+
+
+[1/16/2023 5:09 AM] shunsuikyoraku6208
+Looks pretty nice
+
+
+[1/16/2023 8:47 AM] mahrlx
+I always wanted this as a menu usm!!! 
+I'm really looking forward to using it :Dorime: :Dorime:
+
+
+[1/16/2023 8:48 AM] mahrlx
+I even attempted making it but failed miserably x)
+
+
+[1/17/2023 7:23 AM] haku.8324
+i cant wait for this mod
+
+
+[1/18/2023 1:07 AM] dennisstanistan
+you can try extracting the menu fmv from the ps2 files
+
+
+[1/18/2023 1:07 AM] dennisstanistan
+i'm sure there is a pcsx2 plugin that can get them
+
+
+[1/18/2023 1:07 AM] dennisstanistan
+or you can fuck with the render buffer in pcsx2 somehow to hide the UI
+
+
+[1/18/2023 1:08 AM] dennisstanistan
+to get the FMV
+
+
+[1/18/2023 1:10 AM] sonny4546
+The menu doesn't seem to use fmv but I'll check anyways
+
+
+[1/18/2023 9:54 AM] mahrlx
+It's using textures+animations, I tried to do what dennis said, hiding the menu and screen recording but the results were trash
+
+
+[1/20/2023 6:00 PM] sonny4546
+Mod's complete, Unfortunately commissioner asked to keep it private for now. :)
+
+{Reactions}
+fbm
+
+[1/20/2023 6:10 PM] mahrlx
+https://tenor.com/view/why-crying-emotional-tears-sobbing-gif-17306861
+
+{Embed}
+https://tenor.com/view/why-crying-emotional-tears-sobbing-gif-17306861
+https://images-ext-1.discordapp.net/external/7LMD2xojdHYb2vx8Sa6C96_18DCua_74oPG5k-Jjxjs/https/media.tenor.com/Z8nFcOUhEP0AAAAD/why-crying.png
+
+{Reactions}
+FeelsArisMan
+
+[1/20/2023 6:11 PM] mahrlx
+The one medusa uses, the creator told him to not share it as well
+We can never have this mod i guess:fbm:
+
+
+[1/20/2023 6:52 PM] haku.8324
+m a n
+
+
+[1/20/2023 11:21 PM] olcadan13
+can i commission you to make it again but public
+
+
+[1/21/2023 12:02 AM] sonny4546
+lmao, idek if it's okay to do that
+
+
+[1/21/2023 12:14 AM] alik3112
+If your transaction with the original client is finished, maybe?
+
+
+[1/21/2023 12:15 AM] sonny4546
+well it is finished soo... how would I make it different to the other one
+
+
+[1/21/2023 12:15 AM] sonny4546
+new to commissions lol
+
+
+[1/21/2023 12:15 AM] alik3112
+Does the client own the assets you used?
+
+
+[1/21/2023 12:16 AM] alik3112
+If those are public assets, I suppose it's okay
+
+
+[1/21/2023 12:16 AM] olcadan13
+i was def joking
+
+
+[1/21/2023 12:16 AM] olcadan13
+if theyre a streamer and probably even if not that would absolutely piss the commissioner off
+
+
+[1/21/2023 12:20 AM] sonny4546
+Right, lol.. he did say to keep it private for now maybe he'll change his mind soon.
+
+
+[1/21/2023 12:21 AM] alik3112
+You're right!
+
+
+[1/21/2023 12:21 AM] alik3112
+Better to not lose a potential recurring customer
+
+
+[1/21/2023 12:21 AM] alik3112
+Over publicity of a mod
+
+
+[1/21/2023 12:26 AM] alik3112
+Why am I even advising, I've never done commissions lol?!
+
+{Reactions}
+atpCap
+
+[1/21/2023 12:26 AM] sonny4546
+anyone wanna see a preview ingame though?
+
+
+[1/21/2023 12:27 AM] alik3112
+Sure! Share a tiny snipper here
+
+
+[1/21/2023 12:30 AM] sonny4546
+aight
+
+
+[1/21/2023 12:34 AM] sonny4546
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1066274480328036352/TEKKEN_7_2023-01-21_16-27-47.mp4?ex=69bdaf3e&is=69bc5dbe&hm=f6a952112f84b1a6f2c0b5397bd4b78bde9b49840b778b7b9256666ef65de301&
+
+{Reactions}
+😭
+
+[1/21/2023 5:25 AM] mahrlx
+It's so beautiful :fbm:
+
+
+[1/21/2023 7:51 AM] alik3112
+Cool!
+
+
+[1/21/2023 1:21 PM] dennisstanistan
+if it makes you feel better
+
+
+[1/21/2023 1:22 PM] dennisstanistan
+i managed to get the main menu of tag 2 without the UI
+
+{Reactions}
+atpGasm (4)
+
+[1/22/2023 2:05 PM] thei3arracuda
+lol people have been bothering me for this stuff for a while now and now this one is private again.
+
+
+[1/22/2023 2:05 PM] thei3arracuda
+:KEKL:
+
+
+[1/22/2023 2:07 PM] thei3arracuda
+I'd make it but I literally can't make usms that are not corrupted or look like shit.
+
+
+[1/22/2023 2:32 PM] thei3arracuda
+Only thing I can provide is this. I don't even know how Saiki got a decent res image. This is a direct export from the game.
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1066847817424965703/Tekken_5_Main_Menu_.png?ex=69bdcaf4&is=69bc7974&hm=9595facfa2968560f888cb8112491278ca40221eb272fabd1f4ed8e2ee766d48&
+
+
+[1/22/2023 2:43 PM] thei3arracuda
+Anyway, I am out again.
+
+
+[1/23/2023 12:08 AM] dennisstanistan
+he created it from scratch
+
+
+[1/23/2023 12:11 AM] dennisstanistan (pinned)
+here's an ffmpeg command that takes two input videos, stacks them vertically and encodes them to avi:
+```bash
+ffmpeg -i "input.mp4" -i "input.mp4" -filter_complex vstack=inputs=2 -c:v mpeg4 -b:v 18000k -r 30 "output.avi"
+```
+
+
+[1/23/2023 12:12 AM] dennisstanistan
+i got decently sized avi file with decent quality for a 35 second video
+
+
+[1/23/2023 12:12 AM] dennisstanistan
+steven got 18gb in adobe encoder with the same file using rawvideo
+
+
+[1/23/2023 12:13 AM] dennisstanistan
+so use ffmpeg, it's good :pepeD:
+
+{Reactions}
+this
+
+[1/23/2023 12:13 AM] dennisstanistan
+Pinned a message.
+
+
+[1/23/2023 12:16 AM] dennisstanistan
+@Sonny this might be of use for you
+
+
+[1/23/2023 12:42 AM] thei3arracuda
+No, I meant how he got the background image in better quality.
+
+
+[1/23/2023 12:42 AM] thei3arracuda
+I know he added all the lights and things.
+
+
+[1/23/2023 12:42 AM] sonny4546
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1067001395166838794/menu.tga-4x_ThiefGold_110000.png?ex=69bdb13c&is=69bc5fbc&hm=176df1b4d28c3ca7a6e9eae42bd7560d3631e503b4d2eeb565747fba2714ca1b&
+
+
+[1/23/2023 12:42 AM] sonny4546
+upscaled it
+
+
+[1/23/2023 12:43 AM] thei3arracuda
+Tried that too, but mine looked much worse lol
+
+
+[1/23/2023 12:43 AM] thei3arracuda
+I guess that is why you get paid and I don‘t
+
+
+[1/23/2023 12:43 AM] thei3arracuda
+Good work
+
+
+[1/23/2023 12:43 AM] thei3arracuda
+:HaradaNice:
+
+
+[1/24/2023 11:57 AM] dennisstanistan
+what upscaler did you use
+
+
+[1/24/2023 11:57 AM] dennisstanistan
+i tried ESRGAN and SwinIR on the background but it returns shit results
+
+
+[1/25/2023 6:16 PM] dax3477
+Tested it with a d3d11 plugin on PCSX2 to hide the UI elements
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1067991440199782422/image.png?ex=69bd56c9&is=69bc0549&hm=88d4f34513c0350dc082507db1424f199e7e715cef247c1a7983d5951133db14&
+
+
+[1/25/2023 6:16 PM] dax3477
+Kinda works actually
+
+
+[1/25/2023 6:17 PM] dax3477
+Menu highlights shares the same layer as the stage lights, but a little masking should do the work
+
+
+[1/26/2023 6:25 AM] patima.exe
+what is MainMenuCS for? do I need to replace that with the rest below it? (other usm mods don't replace MainMenuCS so I'm confused)
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1068174862792794123/explorer_nL7D6Qno6g.png?ex=69bd58dd&is=69bc075d&hm=4851285f8420d5beac4727cdb1c3798630d7194747f0ab0fbdbf55297b98c169&
+
+
+[2/1/2023 6:22 AM] the_ressen
+Afaik this USM was the Season 1 main menu background (Heihachi face) and it's has rarely shown nowadays
+
+
+[2/1/2023 6:28 AM] patima.exe
+Oh
+
+
+[2/1/2023 6:28 AM] patima.exe
+Good to know
+
+
+[2/1/2023 6:28 AM] patima.exe
+Thanks :Dorime:
+
+
+[2/1/2023 7:33 AM] alik3112
+That combined with solitude ost and Heihachi's death, was amazing!
+
+
+[2/5/2023 1:47 AM] rxdcodx
+Hello guys, how can I make the main menu play different videos with each launch?
+
+
+[2/5/2023 1:47 AM] rxdcodx
+Why are there videos from past seasons?
+
+
+[2/5/2023 2:22 AM] patima.exe
+See the pinned Tutorials 
+Or the tutorials in the Tekkenmods website
+
+
+[2/5/2023 2:32 AM] rxdcodx
+In that guide (https://tekkenmods.com/guide/46/creating-custom-usm-files) describes the basic creation of an .usm file.
+https://tekkenmods.com/guide/45/encryption-of-usm-files describes how to encrypt a file into a game.
+But nothing describes the structure of video files and the principle of choosing videos to play in the main menu of the game
+
+{Embed}
+https://tekkenmods.com/guide/46/creating-custom-usm-files
+Creating Custom USM files
+This guide will lead you through the process of creating custom USM files.
+https://images-ext-1.discordapp.net/external/tCByNkDkLZzSB2cLWTj1A6uEwSBgJ-hN5mgZRodO6Ec/https/tekkenmods.com/user-content/3/posts/46/thumbnails/0ae92f527fe8a1d0-960x540.jpg
+
+{Embed}
+https://tekkenmods.com/guide/45/encryption-of-usm-files
+Encryption Of USM Files
+This guide will lead you through the process of encrypting (custom) USM files.
+https://images-ext-1.discordapp.net/external/FYh-p0a7CRNTISLfpG0WnBPA4FnH3x9JEna4xBa9UDM/https/tekkenmods.com/user-content/3/posts/45/thumbnails/a1e51d9109110d7f-960x540.jpg
+
+
+[2/5/2023 2:35 AM] patima.exe
+Ah ok
+
+
+[2/5/2023 2:35 AM] patima.exe
+One sec
+
+
+[2/5/2023 2:39 AM] patima.exe
+after you create your new file, you only need to move it to this folder
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1071741760776187944/explorer_ISIWpbHr85.png?ex=69bdcc8b&is=69bc7b0b&hm=958ab0c0b4353fba20c1c4ee1387b8288750f0d46449fe4c22a8eab592a03280&
+
+
+[2/5/2023 2:39 AM] patima.exe
+(selected files are an example for Main Menu files)
+
+
+[2/5/2023 2:40 AM] patima.exe
+keep backup files of the original just incase
+
+
+[2/5/2023 2:40 AM] patima.exe
+@RXDCODX
+
+
+[2/5/2023 2:42 AM] patima.exe
+idk what file is what video exactly, better test things or ask around if you want to look for specific stuff
+
+
+[2/5/2023 2:42 AM] rxdcodx
+yes, i did, but it plays only that file https://i.imgur.com/1MMH5Oi.png
+
+{Embed}
+https://imgur.com/1MMH5Oi
+https://images-ext-1.discordapp.net/external/PwJaIK6K9VKVjcfGB6XGlDpGk2N-yUjlvYsviKp3hEg/https/i.imgur.com/1MMH5Oi.png
+
+
+[2/5/2023 2:43 AM] patima.exe
+thats the season 1 usm
+
+
+[2/5/2023 2:43 AM] rxdcodx
+i want it to randomly play one of these files when i start the game https://i.imgur.com/yvqSVN9.png
+
+{Embed}
+https://imgur.com/yvqSVN9
+https://images-ext-1.discordapp.net/external/WJujTE_HhoyItvDfm7DQVQ6eSaOD8BpgSrx9bv-mwsA/https/i.imgur.com/yvqSVN9.png
+
+
+[2/5/2023 2:44 AM] patima.exe
+hmmmmm
+
+
+[2/5/2023 2:45 AM] patima.exe
+I guess someone else might know more
+I'm not knowledgeable in this stuff lul
+
+
+[2/5/2023 3:33 AM] olcadan13
+this is a complete guess
+
+
+[2/5/2023 3:33 AM] olcadan13
+but im gonna assume they play in order
+
+
+[2/5/2023 3:33 AM] olcadan13
+like how in the default main menu it flashes vids of like jin and fahkumram and stuff
+
+
+[2/5/2023 10:45 AM] rxdcodx
+https://i.imgur.com/sWy36ei.png :QstnMrk: :QstnMrk: :QstnMrk: :QstnMrk:
+
+{Embed}
+https://imgur.com/sWy36ei
+https://images-ext-1.discordapp.net/external/bfwl9spA5qwa9_dQ71p-XoblZk7EOB44GAiiQ2M7kTA/https/i.imgur.com/sWy36ei.png
+
+
+[2/5/2023 10:46 AM] rxdcodx
+???
+
+
+[2/5/2023 11:06 AM] rxdcodx
+:QstnMrk:
+
+
+[2/5/2023 11:22 AM] rxdcodx
+guys, can you tell me the versions of the wannacri and python-json-logger modules please?
+
+
+[2/5/2023 11:23 AM] patima.exe
+I think your doing it right
+
+
+[2/5/2023 11:23 AM] patima.exe
+just test your files
+
+
+[2/5/2023 11:23 AM] rxdcodx
+did u mean .usm files?
+
+
+[2/5/2023 11:24 AM] rxdcodx
+or .py?
+
+
+[2/5/2023 11:25 AM] patima.exe
+in here you encrypted your file right?
+
+
+[2/5/2023 11:25 AM] rxdcodx
+yep
+
+
+[2/5/2023 11:25 AM] patima.exe
+then your file is ready
+
+
+[2/5/2023 11:26 AM] patima.exe
+just rename it to the file name you want to replace
+
+
+[2/5/2023 11:26 AM] patima.exe
+and move it to the correct location
+
+
+[2/5/2023 11:26 AM] rxdcodx
+but the file disappears after trying to encrypt
+
+
+[2/5/2023 11:26 AM] rxdcodx
+example
+
+
+[2/5/2023 11:26 AM] patima.exe
+thats strange
+
+
+[2/5/2023 11:27 AM] rxdcodx
+before https://i.imgur.com/5lGYeCz.png
+
+{Embed}
+https://imgur.com/5lGYeCz
+https://images-ext-1.discordapp.net/external/TXQI74oJQ2A9Q_Vl-y1MzNvs-xFTJ-E5HAhMHvYZKkw/https/i.imgur.com/5lGYeCz.png
+
+
+[2/5/2023 11:27 AM] rxdcodx
+after https://i.imgur.com/xHWX4tu.png
+
+{Embed}
+https://imgur.com/xHWX4tu
+https://images-ext-1.discordapp.net/external/TOFdGKGjy8Yd1VrWe-btN7vTHGz4uzo7NSth5EQ2UDU/https/i.imgur.com/xHWX4tu.png
+
+
+[2/5/2023 11:27 AM] patima.exe
+hmmmmmmm
+
+
+[2/5/2023 11:27 AM] patima.exe
+its not supposed to disappear
+
+
+[2/5/2023 11:28 AM] rxdcodx
+@stoner037 can you say your versions of wannacri and json logger please?
+
+
+[2/5/2023 11:29 AM] patima.exe
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1071875182429491350/ScaleformVideoEncoder_0aLlOMsEuM.png?ex=69bda00d&is=69bc4e8d&hm=5082e0481a338f1c5bb30f06ebfb167dbad0b5edd4c590e52d89fa37a4ec1927&
+
+
+[2/5/2023 11:29 AM] patima.exe
+everything is from the guides
+
+
+[2/5/2023 11:51 AM] rxdcodx
+i did all from guides too and it gives me errors back
+
+
+[2/5/2023 11:51 AM] rxdcodx
+i tryed to use wannacri 0.2.5 and 0.2.4 - errors still in
+
+
+[2/11/2023 5:45 PM] twin_t
+Anybody happen to know how to convert/access the bk2 files from the Arcade Port, Fated Retribution into usm format, or a format I can use to make it into one?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1074144173575385158/image.png?ex=69bd4f77&is=69bbfdf7&hm=c1e5a394323647eac05b663340acfa26eedca3ad630c9cbfb66875364992c3df&
+
+
+[2/12/2023 3:26 AM] a5tronomy
+http://www.radgametools.com/bnkmain.htm
+
+{Embed}
+http://www.radgametools.com/bnkmain.htm
+Bink Video!
+RAD Game Tools' web page. RAD makes Bink
+Video, the Telemetry Performance Visualization System, and Oodle Data Compression - all popular video game middleware.
+
+
+[2/16/2023 6:49 PM] mahrlx
+could anyone send me the usm file of this background?
+I messed up and forgot to back it up
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1075972130363146340/20230217043426_1.png?ex=69bd5e62&is=69bc0ce2&hm=ee85d23658fb180c303089d3b2b73ece6756ce28284846c073bc080832a659de&
+
+
+[2/16/2023 7:30 PM] dax3477
+A bit of a late reply on this but, here's the better one from the arcade files lol, I din't know Bamco actually downscaled this background for the PS2 version
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1075982636964663326/64out.png?ex=69bd682b&is=69bc16ab&hm=58ee546c04c829e269b83e6ece876beac9867cdd26c97a18024173217205cd94&
+
+{Reactions}
+👍 (3)
+
+[2/16/2023 7:32 PM] dax3477
+320x220 vs 640x480 lol
+
+
+[2/16/2023 7:32 PM] dax3477
+Just posting it here if anyone needs a better source for upscaling
+
+
+[2/17/2023 3:35 PM] mahrlx
+Guys please:fbm:
+
+
+[2/17/2023 3:37 PM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1076286308021964870/Customize.usm?ex=69bdda3c&is=69bc88bc&hm=636078ee635e975a706b7490d06f17c78a9e2ad5ca30f4f7cb01ebba1d250207&
+
+
+[2/17/2023 3:49 PM] mahrlx
+hmmm i dont think it's Customize.usm
+I think its named mainmenu loop? or smth like that
+
+
+[2/17/2023 3:51 PM] mahrlx
+One sec Lemme make sure
+
+
+[2/17/2023 3:51 PM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1076289916545277972/MainMenu_loop.usm?ex=69bd34d8&is=69bbe358&hm=1ba35d0667e4efa445d1b2b2c271d3f8838baa93d7e24a0f6a0120459b60886b&
+
+
+[2/17/2023 3:53 PM] mahrlx
+tysm! :D
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1076290413595459604/image.png?ex=69bd354f&is=69bbe3cf&hm=b446438f82be65726b59dadf195c1fda7a824795c501aada37f4fcb908fc1e87&
+
+
+[2/18/2023 5:36 AM] thei3arracuda
+You can also just delete usms and verify via steam, to get the originals back.
+
+
+[2/18/2023 5:48 AM] mahrlx
+Yea but the thing is
+I've done that thing where you replaced story usms with empty usm (black screen?) To save space
+So I didn't want to do it cuz it might re download like 30gbs
+
+
+[2/26/2023 10:44 AM] dax3477
+Anyone knows how to avoid the usm videos from flickering/flashing green?
+
+
+[2/26/2023 10:45 AM] dax3477
+Trying to replace the GRFTNB screen but its keep flashing green
+
+
+[3/8/2023 12:49 AM] patima.exe
+New update threw away all my modded usm ._.
+
+{Reactions}
+this
+
+[3/8/2023 12:34 PM] dennisstanistan
+set modded usm files to read only
+
+
+[3/8/2023 12:34 PM] dennisstanistan
+right click -> properties -> toggle read only
+
+
+[3/8/2023 12:34 PM] patima.exe
+:Dorime: :Dorime: :Dorime:
+
+
+[3/18/2023 5:48 AM] sonny4546
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1086632310327234612/2023-03-18_20-47-56.mov?ex=69bd4233&is=69bbf0b3&hm=6d6e1d3dd1a117575cc711fb2eee3157ad34c443a6469bd94aa114753db998ad&
+
+
+[3/18/2023 5:48 AM] sonny4546
+also gonna work on the UI
+
+
+[3/18/2023 5:49 AM] sonny4546
+it's gonna be a big overhaul on the loading screen
+
+
+[3/18/2023 6:35 AM] patima.exe
+YOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+
+
+[3/18/2023 6:35 AM] patima.exe
+thats so cool omg
+
+
+[3/18/2023 7:15 AM] parodyyy2
+Yoooo  awesome 💪
+
+
+[3/18/2023 9:24 AM] mahrlx
+looks awesome af!!!
+please tell me this isn't a private mod :')
+
+
+[3/18/2023 6:43 PM] sonny4546
+Fortunately it isn't a commission :)
+
+{Reactions}
+❤️
+
+[3/18/2023 8:11 PM] mahrlx
+https://tenor.com/view/hooray-letsgo-lets-go-gif-18410791
+
+{Embed}
+https://tenor.com/view/hooray-letsgo-lets-go-gif-18410791
+https://images-ext-1.discordapp.net/external/6VPHvt_y_L40mowIKYX7R_J_JAhrqtKBfLakRKENq3E/https/media.tenor.com/I4d1QyAghmUAAAAD/hooray-letsgo.png
+
+
+[3/19/2023 6:11 AM] sonny4546
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1087000368145256478/t6ui.mp4?ex=69bd477b&is=69bbf5fb&hm=03d2508dbe53db1611bf3f965a5bf75d2e99d5385be3a3fa2d67ccca7270488b&
+
+
+[3/19/2023 6:11 AM] sonny4546
+It's getting there
+
+
+[3/19/2023 6:11 AM] sonny4546
+lol
+
+
+[3/19/2023 6:12 AM] .umin
+yoooooo wth
+
+
+[3/19/2023 6:12 AM] .umin
+looks sick
+
+
+[3/19/2023 6:13 AM] .umin
+did you edit the swf?
+
+
+[3/19/2023 6:14 AM] sonny4546
+yes
+
+
+[3/19/2023 6:15 AM] .umin
+feels good...I'll expect
+
+
+[3/19/2023 6:19 AM] sonny4546
+making a "Tekken 6 hybrid prime tournament global revolution season 70 highly compressed pak mod no virus pc only" mod
+
+{Reactions}
+LeeKEKWait (3)
+
+[3/19/2023 6:19 AM] a5tronomy
+... sounds good
+
+
+[3/19/2023 6:19 AM] a5tronomy
+https://tenor.com/view/negan-gif-22807016
+
+{Embed}
+https://tenor.com/view/negan-gif-22807016
+https://images-ext-1.discordapp.net/external/Kqh09M8JP4fNMXamlGxlXMYrolJVXeAQXxzS2gB1J0g/https/media.tenor.com/c4pMoDgrtDgAAAAD/negan.png
+
+{Reactions}
+atpRtsd
+
+[3/19/2023 7:22 AM] Deleted User
+You forgot "100% Free download"
+
+
+[3/19/2023 7:22 AM] Deleted User
+:yeaaaBoi:
+
+
+[3/19/2023 8:28 AM] mahrlx
+this is crazy!!!
+
+
+[3/22/2023 12:31 AM] maonomura757
+does anyone have the backup of characterselect usm?
+
+
+[3/24/2023 9:31 AM] dennisstanistan
+if it were
+
+
+[3/24/2023 9:31 AM] dennisstanistan
+i'd pay you more than the commissioner
+
+
+[3/24/2023 9:31 AM] dennisstanistan
+just out of spite for the original commissioner :KappaClap:
+
+
+[3/24/2023 6:57 PM] sonny4546
+Kekw
+
+
+[4/9/2023 8:15 AM] penanrookit
+Somebody got a list to know which is which and what part of the game they affect?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1094641676884119612/image.png?ex=69bd6481&is=69bc1301&hm=763694eff73bcd7fd7583cfb6ba1ce613250d338556c4c8e9fd703c95f2bee02&
+
+
+[4/9/2023 10:51 AM] mahrlx
+I believe there's a tool that converts them to mp4 so you can see which is which
+
+
+[4/9/2023 10:53 AM] mahrlx
+Here https://discord.com/channels/463113467738456067/729626975303630848/827874351465627669
+
+
+[4/9/2023 10:55 AM] penanrookit
+Lol
+
+{Reactions}
+pepeehm
+
+[4/26/2023 9:29 AM] mahrlx
+uhh could anyone send me this "press any button" screen usm?
+I forgor to back it up :pepeehm:
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1100820920639180830/maxresdefault.jpg?ex=69bd75df&is=69bc245f&hm=5afe44930c0c00dfe494bbaf9d1026f13f07c8d39cb01db5e0a26c4c13d30016&
+
+
+[4/26/2023 9:43 AM] kulaggin
+Path
+
+
+[4/26/2023 9:43 AM] kulaggin
+Give
+
+
+[4/26/2023 9:45 AM] a5tronomy
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1100825100388925460/Title_Loop.usm?ex=69bd79c4&is=69bc2844&hm=70211a44295badfee9980de42c8889a9a1e6f5dd2254f286f2d33632e2532842&
+
+
+[4/26/2023 9:45 AM] a5tronomy
+@Mahrlx
+
+
+[4/26/2023 9:58 AM] mahrlx
+tysm :pepelove:
+
+
+[5/5/2023 5:51 AM] maonomura757
+btw, what's the usm file of get ready for the next battle?
+
+
+[5/5/2023 6:16 AM] maonomura757
+cant extract usm to mp4
+
+
+[5/5/2023 6:16 AM] maonomura757
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1104033964596928612/image.png?ex=69bd48c1&is=69bbf741&hm=854cec474b40bd065e32686a7b16501720b77516a9a276e295b98e9486484c9d&
+
+
+[5/5/2023 6:16 AM] maonomura757
+i dont know what happened
+
+
+[5/5/2023 6:20 AM] maonomura757
+help
+
+
+[5/5/2023 6:26 AM] maonomura757
+need help
+
+
+[5/5/2023 6:26 AM] maonomura757
+i cant extract usm files to mp4
+
+
+[5/5/2023 6:31 AM] a5tronomy
+What tool are you using
+
+
+[5/5/2023 6:31 AM] maonomura757
+tekken 7 video extractor
+
+
+[5/5/2023 6:31 AM] a5tronomy
+The one I uploaded?
+
+
+[5/5/2023 6:31 AM] maonomura757
+yea
+
+
+[5/5/2023 6:32 AM] a5tronomy
+which usm are you trying to extract
+
+
+[5/5/2023 6:32 AM] maonomura757
+makuai_start and loop
+
+
+[5/5/2023 6:32 AM] maonomura757
+for my cursed tiktok tts announcer mod
+
+
+[5/5/2023 6:33 AM] a5tronomy
+Weird, should work
+
+
+[5/5/2023 6:33 AM] a5tronomy
+I'll try to extract them for you in a second
+
+
+[5/5/2023 6:33 AM] maonomura757
+but suddenly i can't extract it
+
+
+[5/5/2023 6:33 AM] maonomura757
+this happened
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1104038169135038494/image.png?ex=69bd4cab&is=69bbfb2b&hm=fd61b899b8dfd44d86a7f48bb4692f945949f480a4cdbe4a0d80ed56bf1f082d&
+
+
+[5/5/2023 6:33 AM] maonomura757
+i don't know why, but thanks again
+
+
+[5/5/2023 6:34 AM] maonomura757
+i followed this guide https://tekkenmods.com/guide/45/encryption-of-usm-files installing python, wannacri. seems to work just fine
+
+{Embed}
+https://tekkenmods.com/guide/45/encryption-of-usm-files
+Encryption Of USM Files
+This guide will lead you through the process of encrypting (custom) USM files.
+https://images-ext-1.discordapp.net/external/OMITDmVWPnl86NXPcuIubi8IDtcnrL_uQA-Fx0kbmy8/https/dist.tekkenmods.com/dist-cache/1920/3/posts/45/thumbnails/a1e51d9109110d7f-1920x1080.jpg
+
+
+[5/5/2023 6:34 AM] a5tronomy
+huh
+
+
+[5/5/2023 6:34 AM] a5tronomy
+thats for making usms
+
+
+[5/5/2023 6:35 AM] maonomura757
+oh there's no related to this?
+
+
+[5/5/2023 6:35 AM] a5tronomy
+no
+
+
+[5/5/2023 6:36 AM] maonomura757
+okay, i see. but yeah, doesn't work on mine
+
+
+[5/5/2023 6:45 AM] maonomura757
+i'll wait
+
+
+[5/5/2023 6:51 AM] parodyyy2
+I remember seeing progress on a tekken 6 loading screen mod with the t6 announcer. Who was originally working on that?
+
+
+[5/5/2023 7:19 AM] maonomura757
+about the usm to mp4 files, it does work even it doesnt work
+
+
+[5/5/2023 7:19 AM] maonomura757
+but it does extract the m2v file which i converted to mp4 online
+
+
+[5/5/2023 7:19 AM] maonomura757
+yeah
+
+
+[5/5/2023 7:52 PM] long_live_the_king.
+Is there a guide to change the main menu screen ?
+
+
+[5/5/2023 8:25 PM] mahrlx
+https://tekkenmods.com/guide/46/creating-custom-usm-files
+
+{Embed}
+https://tekkenmods.com/guide/46/creating-custom-usm-files
+Creating Custom USM files
+This guide will lead you through the process of creating custom USM files.
+https://images-ext-1.discordapp.net/external/-rrKS9p36mPlXWr9-uwF04WAbkA1s4IwHR-DqvEnRh8/https/dist.tekkenmods.com/dist-cache/1920/3/posts/46/thumbnails/0ae92f527fe8a1d0-1920x1080.jpg
+
+
+[5/5/2023 8:49 PM] long_live_the_king.
+Thank you
+
+
+[5/8/2023 4:37 PM] dcoopers
+you didn't convert the video to .avi and use scaleform to create the usm file?
+
+
+[5/8/2023 5:18 PM] maonomura757
+what i mean is that i use the usm video extraction tool for extracting that usm file, since it doesnt work for me, converting usm to mp4. but it does extract the m2v file
+
+{Reactions}
+🤔
+
+[5/28/2023 9:32 AM] morningstar__
+could someone tell me which .usm files are the ones that could cause this:
+
+
+[5/28/2023 9:32 AM] morningstar__
+https://cdn.discordapp.com/attachments/1019688892951171072/1112413506449457262/image.png
+
+{Embed}
+https://cdn.discordapp.com/attachments/1019688892951171072/1112413506449457262/image.png
+https://media.discordapp.net/attachments/1019688892951171072/1112413506449457262/image.png?ex=69bd724f&is=69bc20cf&hm=38d9bfcf157ec3d5f1048b6a6596c69393e5dc2a1864fb468d6fb2db3e85f049&
+
+
+[5/28/2023 9:32 AM] morningstar__
+i fiddled around with them trying to replace them but this ended up happening.
+
+
+[5/28/2023 9:32 AM] morningstar__
+honestly just want to get the original .usm files back specifically for this menu or get the video with heihachi working, see below (not the online menu etc, just the video files for this part of the menu)
+
+
+[5/28/2023 9:33 AM] morningstar__
+this was the intention but yeah sometimes i get the black screen as a background for some reason:
+
+
+[5/28/2023 9:33 AM] morningstar__
+https://cdn.discordapp.com/attachments/1019688892951171072/1112413928761344030/image.png
+
+{Embed}
+https://cdn.discordapp.com/attachments/1019688892951171072/1112413928761344030/image.png
+https://media.discordapp.net/attachments/1019688892951171072/1112413928761344030/image.png?ex=69bd72b4&is=69bc2134&hm=a0f7c5095ad7f9a1ef9b937c4e93110be26044ff84a66fc9ac8651ac5385524a&
+
+
+[5/28/2023 9:34 AM] morningstar__
+TLDR: preferably i want the heihachi video to be present in the main menu at all times but, sometimes i get a random black background which i have no clue on how to fix.
+
+
+[5/29/2023 2:40 PM] dcoopers
+your images never loaded in discord. they just buffering. so nobody see your problem
+
+
+[5/29/2023 2:56 PM] morningstar__
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1112862041775026246/Screenshot_20230529_235622_Discord.jpg?ex=69bdc28a&is=69bc710a&hm=7faeda748403299ffc480ce840bdc06c9e4c3b410556819cddd8067005110329&
+
+
+[5/29/2023 2:56 PM] morningstar__
+This is how it looks like on my end
+
+
+[5/29/2023 2:56 PM] morningstar__
+Both on my desktop and phone
+
+
+[5/29/2023 3:09 PM] dcoopers
+weird, mite be my internet
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1112865259473088564/image.png?ex=69bdc589&is=69bc7409&hm=489acb74edc8bb0ca014ea87f54a48548b031b3b4164d1324b4e36b40f059f19&
+
+
+[6/11/2023 6:14 AM] leakegg
+It's not even reaching on my own end either
+
+{Reactions}
+👀 (2)
+
+[7/17/2023 6:10 PM] shadowth117
+So I was looking to make custom encrypted usms for another game, but ran into issues with wannacri. 
+Was wondering if anyone could help on that. I'm not entirely sure where that .bat and encryption python file are supposed to go so I just slapped them next to the wannacri python stuff. 
+Either way, attempted to run wannacri independently or go through the .bat had similar issues and I'm not sure why. 
+Is there a video of someone converting these maybe?
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1130667940765769768/image.png?ex=69bd4753&is=69bbf5d3&hm=c74bbb2a23d587dc311bb6147534429a8e61468a0303f4593718868497493b99&
+https://cdn.discordapp.com/attachments/945662878097219585/1130667941034201149/image.png?ex=69bd4753&is=69bbf5d3&hm=fea641cd161829bb4a54ea215a57c42e25539b199f2a530e2d758729a87d6192&
+
+
+[7/17/2023 6:11 PM] shadowth117
+overall, I don't see why the process should be any different for the game in question, aside from the key so any help would be appreciated!
+
+
+[7/18/2023 3:56 AM] a5tronomy
+The python and batch file don't have to be in the same folder as wannacri because the python file imports the needed classes from wannacri
+
+
+[7/18/2023 3:57 AM] a5tronomy
+The only thing you should have to do is change the encryption key in the python file which is the variable usmkey
+
+
+[7/18/2023 8:14 AM] shadowth117
+Well, unfortunately that means I was pretty much doing stuff right here, as far as this part. I'll check permissions junk I suppose, just super strange since extracting the video with wannacri works perfectly fine. 
+
+Appreciate the input!
+
+
+[7/18/2023 8:46 AM] a5tronomy
+If you want you can send me the usm over and I will see what I can do
+
+
+[7/18/2023 8:57 AM] shadowth117
+well, I was hoping to find a solution and make a guide for doing it in general for PSO2
+
+
+[7/18/2023 8:57 AM] shadowth117
+I didn't have a particular one in mind here
+
+
+[7/18/2023 8:57 AM] shadowth117
+but I guess I can share the altered .bat around and see if people can get that going for themselves
+
+
+[7/18/2023 8:57 AM] shadowth117
+Appreciate the offer though, thanks
+
+
+[7/19/2023 9:35 PM] chrissg
+thats all? i have to convert the mp4 to avi and wav then convert these 2 into usm????
+
+
+[7/19/2023 10:43 PM] chrissg
+need help for the usm? it didnt show the video of tekken 7 custom intro.
+all i did is to convert mp4 to avi and wav to encode into usm
+
+
+[7/19/2023 11:17 PM] dcoopers
+did you encrypt it?
+
+
+[7/19/2023 11:22 PM] dcoopers
+https://tekkenmods.com/guide/45/encryption-of-usm-files
+
+{Embed}
+https://tekkenmods.com/guide/45/encryption-of-usm-files
+Encryption Of USM Files
+This guide will lead you through the process of encrypting (custom) USM files.
+https://images-ext-1.discordapp.net/external/OMITDmVWPnl86NXPcuIubi8IDtcnrL_uQA-Fx0kbmy8/https/dist.tekkenmods.com/dist-cache/1920/3/posts/45/thumbnails/a1e51d9109110d7f-1920x1080.jpg
+
+
+[7/19/2023 11:27 PM] chrissg
+yes
+
+
+[7/19/2023 11:27 PM] chrissg
+i have to validate the files again
+
+
+[7/19/2023 11:27 PM] chrissg
+and do it again
+
+
+[7/19/2023 11:27 PM] chrissg
+what video codec to high quality?
+
+
+[7/19/2023 11:29 PM] dcoopers
+no drop it in the batch file.
+
+
+[7/19/2023 11:29 PM] dcoopers
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1131473011103514766/Untitled.png?ex=69bd921b&is=69bc409b&hm=25d1edebf627339eede9528d3a10cb5206d00d49f357e3ae6f72f9c077b8a3ae&
+
+
+[7/19/2023 11:31 PM] chrissg
+oh ok ill try it again. thank you
+
+
+[7/19/2023 11:31 PM] chrissg
+what video codec to make the video in 1080p hd?
+
+
+[7/19/2023 11:33 PM] dcoopers
+well you suppose to export it as .avi. I usually use my video editor to resize it. I don't really touch the width and height in scaleform
+
+
+[7/19/2023 11:40 PM] chrissg
+what website should i export into avi?
+
+
+[7/19/2023 11:42 PM] dcoopers
+im not sure. trying googling
+
+
+[7/20/2023 12:15 AM] chrissg
+ok i fixed it
+
+
+[7/20/2023 12:20 AM] dcoopers
+:HaradaNice:
+
+
+[7/21/2023 11:57 PM] chrissg
+how to find the video for the side select in the ui folder?
+
+
+[7/21/2023 11:58 PM] chrissg
+for this
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1132205109208686622/image.png?ex=69bd98ed&is=69bc476d&hm=132300e1bfa672ca64be8b1a7e3fc2e95deb040ddab2cc66d168bd57060d7ebc&
+
+
+[7/22/2023 12:10 AM] chrissg
+did know where is the usm for side select?
+
+
+[7/22/2023 12:15 AM] dcoopers
+no. usually if I need to find a usm file. I would download someone else mod and unpack the .pak file to figure out the correct file name on my end.
+
+
+[7/22/2023 12:31 AM] chrissg
+ok i found it
+
+{Reactions}
+10outof10
+
+[7/22/2023 12:40 AM] chrissg
+i see that the mainmenuCS_loop is the side select and it gives me blackscreen if i try to put a gallery background as a test.🤔
+
+
+[7/22/2023 4:02 AM] chrissg
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1132266524233715743/Untitled_video_-_Made_with_Clipchamp_3.mp4?ex=69bdd21f&is=69bc809f&hm=85c77485f6818e77fbdf5143a73853d2427da40127e13cfa2daa3115e1296a03&
+
+{Reactions}
+❤️
+
+[7/22/2023 4:13 AM] kulaggin
+You had me for a split second, I thought it was T8 menu
+
+{Reactions}
+😅 (3)
+
+[7/22/2023 11:25 AM] dcoopers
+im glad u got it working
+
+{Reactions}
+❤️
+
+[7/22/2023 12:16 PM] mahrlx
+Sickkk:LawPog:
+
+
+[7/23/2023 3:12 AM] chrissg
+Side select is mainmenuCS and MainmenuCS_loop.
+
+
+[7/23/2023 10:13 AM] dcoopers
+noted.
+
+
+[8/24/2023 4:33 AM] rayjarted
+what evil spirit took over when you made this? :uncanny:
+
+
+[8/24/2023 4:33 AM] rayjarted
+looks fire tho
+
+{Reactions}
+❤️
+
+[8/24/2023 4:46 AM] armorking
+Tekken 8
+
+
+[8/24/2023 4:47 AM] armorking
+Tekken 8 has me obsessed
+
+
+[8/24/2023 4:54 AM] dnz187
+how did you find King in the CNT
+
+
+[8/24/2023 5:32 AM] armorking
+Genius
+
+
+[8/24/2023 5:33 AM] armorking
+Unbreakable crouch throws, rko and jag sprint take no thought
+
+
+[8/24/2023 5:34 AM] armorking
+Uf3+4 is easy mode ff1
+
+
+[8/24/2023 6:42 AM] dnz187
+excellent
+
+
+[8/24/2023 10:59 PM] sircheeseburgur
+isn't this channel about .usm files
+
+
+[8/24/2023 11:04 PM] armorking
+I'm not sure that's why I posted here
+
+
+[8/25/2023 2:00 AM] alik3112
+This oughta go in #videos
+
+
+[8/25/2023 2:00 AM] armorking
+Understood 🫡
+
+
+[8/30/2023 1:55 PM] isandsis
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1146548771598119042/Teste.mp4?ex=69bdb440&is=69bc62c0&hm=49eaf9fd617a37b874ab7e08ac74822b29f5767d0a5aabe6e6e525d9d1d2c1bb&
+
+
+[8/30/2023 11:14 PM] .umin
+nice
+
+
+[9/14/2023 8:07 PM] isandsis
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1152078104165089351/etr.mp4?ex=69bd6298&is=69bc1118&hm=1282825e819c2338c43d2d443f20f071ba8977c97a2bf7cecdac6c70a7c42366&
+
+
+[9/14/2023 8:07 PM] isandsis
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1152078133537820682/fjn.mp4?ex=69bd629f&is=69bc111f&hm=6787ae152c9ed94e774630fd9f67d1e7fe8dfbcb5dacc89bf6024df96bcc5229&
+
+
+[9/14/2023 11:54 PM] mahrlx
+this looks amazing great job :pepelove:
+
+
+[9/30/2023 1:12 AM] riskyfingerz
+https://www.youtube.com/watch?v=R55hSmP1QNU
+
+{Embed}
+IamPang
+https://www.youtube.com/watch?v=R55hSmP1QNU
+The Average Yoshimitsu Experience
+Fun Fact : Yoshimitsu's online win rate is the worst out of all TEKKEN 7 characters.
+Doesn't mean he's a bad character though!
+
+Sorry for the long wait, midterms really burnt me out.
+
+Edit : I made a mistake on Yoshi's flash rage art input apparently, sorry Yoshi discord!
+
+Credits :
+Fortunate Son - Creedence Clearwater Revival - Cover by The Dol...
+https://images-ext-1.discordapp.net/external/bENmoQmxNtSFcjhnrzkgbyxa5JEj_8oRKRA4BqExR48/https/i.ytimg.com/vi/R55hSmP1QNU/maxresdefault.jpg
+
+
+[9/30/2023 1:12 AM] riskyfingerz
+for a laugh
+
+
+[10/5/2023 5:15 PM] isandsis
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1159645031506907207/lahn1.mp4?ex=69bd3a58&is=69bbe8d8&hm=deb79c4b60f6ae4f7e054b6425f206acc86c409da6581cb93346d2fc8bd66792&
+
+
+[10/5/2023 5:17 PM] isandsis
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1159645456226324591/lahn1.mp4?ex=69bd3abd&is=69bbe93d&hm=46457f38a6ee674e170b1575790af26ac515ba0d4c5a0d9156b7091b560b73f3&
+
+
+[10/5/2023 6:48 PM] isandsis
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1159668377602764830/lahndkshopee.mp4?ex=69bd5016&is=69bbfe96&hm=dfbbd7c66a652572c9f8854507c4724850c3d3266d14032fba3a872d93f03d2f&
+
+
+[10/26/2023 1:45 PM] .umin
+i first try usm
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1167202318270337105/02.mp4?ex=69bdb1de&is=69bc605e&hm=2d98107bb67ced591bdaba74ca0a523e954860435ab8e2dd5d122b5754ae8877&
+
+{Reactions}
+HaradaNice (2) PepeExcited (2)
+
+[10/26/2023 1:46 PM] .umin
+need to fix the resolution of my usm 🥲
+
+
+[10/26/2023 11:33 PM] a5tronomy
+Stage looks really good!!
+
+{Reactions}
+❤️
+
+[10/27/2023 12:24 AM] .umin
+Thanks-!
+
+
+[10/28/2023 10:19 PM] flamecrow
+noice
+
+
+[11/2/2023 1:51 AM] cddtreborn
+Can u make it less blue and blurry? I like the robot guys.
+
+{Reactions}
+pepelove
+
+[11/2/2023 3:18 AM] .umin
+I already released this : https://discord.com/channels/463113467738456067/1168930209978929234
+
+
+[11/2/2023 6:08 AM] cddtreborn
+Ah ok nvm
+
+
+[11/3/2023 8:38 AM] razzorblack
+Hi, I'm trying to make a showcase video for my stage mod, and I wanted to make the characters invisible. Is there any mod around that does the trick?
+
+
+[11/3/2023 8:48 AM] crosss95
+Record it in the ue
+
+{Reactions}
+👍
+
+[11/3/2023 9:19 AM] cddtreborn
+With the j browser u can just remove the chars from the scene. I guess we can make a simple bp to do it.
+
+
+[11/3/2023 9:20 AM] razzorblack
+Ty, although I found another way around it already, for anybody interested, its a simple in game setup with the next mods:
+
+
+[11/3/2023 9:20 AM] razzorblack
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1170034849906692096/2P-invisible.zip?ex=69bd73de&is=69bc225e&hm=f6ec101f920ac4e7abf2497e934433f326dfb4e3cf1248d6c0ae6e09cf9b088f&
+
+
+[11/3/2023 9:20 AM] razzorblack
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1170034868286136361/HUD_NoHUD_P.zip?ex=69bd73e2&is=69bc2262&hm=d14fb2e8c81740558cc603632f4f00311bf190693ca88149a445ba1ffdcab3e9&
+
+
+[11/3/2023 9:20 AM] razzorblack
+
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1170034889022787725/NoLowerHUD_P.zip?ex=69bd73e7&is=69bc2267&hm=636fd742d0c824729820e143c9c30ccae766c3a3aa21afa1fa3bf1ef8f101897&
+
+
+[11/3/2023 9:21 AM] razzorblack
+2P-invis doesnt work on practice mode so you gotta setup a vs offline game with infinite round time and its ready
+
+
+[11/3/2023 4:42 PM] razzorblack
+Could you share your usm video propperties? like resolution, fps and bitrate? I'm trying to make a video preview for my map, but can't make it work
+
+
+[11/4/2023 5:38 AM] .umin
+I don't remember setting.
+
+Extract the original usm using this and compare : https://discord.com/channels/463113467738456067/729626975303630848/827874351465627669
+
+{Reactions}
+👍
+
+[11/24/2023 6:50 PM] kingsoftekken_aka_mohsen5asim
+https://www.youtube.com/watch?v=DA3cijT7eYQ
+
+{Embed}
+Kings Of Tekken
+https://www.youtube.com/watch?v=DA3cijT7eYQ
+RoboCop Mod For Tekken 7 Release
+what to equip is in the video download at tekkenmods.
+https://tekkenmods.com/mod/3024/robocop-mod-for-jin
+https://images-ext-1.discordapp.net/external/zqQ1ktNFBFqL7OrNuwJxYdTCLZkHtwJUBbcntUeLPJs/https/i.ytimg.com/vi/DA3cijT7eYQ/maxresdefault.jpg
+
+
+[12/19/2023 5:08 PM] cutwest707
+https://youtu.be/1wXVGS8EpoQ?si=WTX2ym52y0fBi5Os
+
+{Embed}
+CUTWEST707
+https://www.youtube.com/watch?v=1wXVGS8EpoQ
+Tekken 8 - Bruce Irvin V2 Moveset Mod Showcase [Link In Description]
+Shout out to UMIN, PM. Razor, and Kn!ght
+
+https://tekkenmods.com/mod/2874/bruce-irvin-v2-updated-tekken-8-moveset-mod-concept
+
+#Tekken8 #Tekken7 #BruceIrvin
+https://images-ext-1.discordapp.net/external/6tVBt67aV6abfmc8dQMaKeqhwZHqtQitUQ_YBxA1w8c/https/i.ytimg.com/vi/1wXVGS8EpoQ/maxresdefault.jpg
+
+{Reactions}
+👍 💪🏼
+
+[1/21/2024 8:47 AM] isandsis
+https://streamable.com/6hgbf4
+
+{Embed}
+https://streamable.com/6hgbf4
+nezukando
+https://images-ext-1.discordapp.net/external/SfkMIGd7Q9Tb-ZE0RpqyoZjRFNqrPbO1_ufMit16Nok/%3FExpires%3D1706114700%26Signature%3DZqKrnWHrB9D~3~EVnXVzd44MU1OM7JUhYH7Gs360uvOpS8xy-PlvswubybSc94~8kJYcl2Avs-uChHkAepH3rpABKTjpqZjF56scRQJ-f90Kccvbx3Dt9GcLD-cIeOkCoTgjQTpEUcHAZKODVyug-zsVDsAmmREi~xEUkADCOz65E21AJnia6d8WSx2jWUSgzUBBU5OyFgDUb6FaJhj2QpQh-Z8Hs587LgLoBCGGSrKUuDcZ6taZQxDVueG6m-eMQjPIhS-rBvsO6ckSOIjqA2m0vLWO~P6G9l7blyRbX~Ip5udcBL80C-yZysU4xs2wJAmgppqtQZEqiweGl2nHzg__%26Key-Pair-Id%3DAPKAIEYUVEN4EVB2OKEQ/https/cdn-cf-east.streamable.com/image/6hgbf4.jpg
+
+
+[5/21/2024 9:57 AM] 8yaron8
+https://tenor.com/view/tf2-heavy-pootis-perfect-enjoy-gif-24940564
+
+{Embed}
+https://tenor.com/view/tf2-heavy-pootis-perfect-enjoy-gif-24940564
+https://images-ext-1.discordapp.net/external/bn41j152U0dv3sUVMFdXlxphoJYDvaRlyNwz_vWXXjU/https/media.tenor.com/AsDM0P7CTSUAAAAe/tf2-heavy.png
+
+
+[12/24/2024 8:02 PM] haruto59100
+hey, i mod sparking zero and usm are encrypted like in tekken 7.
+
+
+[12/24/2024 8:02 PM] haruto59100
+how i can find the usm key ?
+
+
+[12/24/2024 8:03 PM] haruto59100
+like ppl did for tekken 7
+
+
+[3/2/2025 3:02 AM] pogchamp_peter_33883
+BTW, if anybody's searching for a tool to decrypt usm videos, [here you go](https://github.com/kokarare1212/CRID-usm-Decrypter)
+
+{Embed}
+https://github.com/kokarare1212/CRID-usm-Decrypter
+GitHub - kokarare1212/CRID-usm-Decrypter
+Contribute to kokarare1212/CRID-usm-Decrypter development by creating an account on GitHub.
+https://images-ext-1.discordapp.net/external/bch6ORYL8bbg1NlHWvQyEmjNOT_MT_ZMeDKqXaSEcFw/https/opengraph.githubassets.com/7607724e6cdcae0417fca38ea471a527c047e29debae27dac01a29590aa1429d/kokarare1212/CRID-usm-Decrypter
+
+
+[3/2/2025 3:03 AM] pogchamp_peter_33883
+where `a` is the last half of the key, while `b` is the first half:
+
+-a C4CF453D -b 00A1CACC
+
+
+[11/12/2025 10:46 AM] killdubo
+Guys is it possible to extract t7 videos now??
+
+
+[11/13/2025 6:01 AM] thereapertgm
+it was always possible?
+
+
+[11/13/2025 6:01 AM] thereapertgm
+right?
+
+
+[11/13/2025 6:02 AM] thereapertgm
+😅 I dont remember its been too long but I think it was  possible, though TEKKEN 7 USMs were encrypted but there was a tool to decrypt them after which they can be extracted
+
+
+[11/13/2025 6:08 AM] thereapertgm
+decryption scripts included
+
+{Attachments}
+https://cdn.discordapp.com/attachments/945662878097219585/1438530931743789136/Tekken7_USM_Encryption.zip?ex=69bd54d4&is=69bc0354&hm=8f8269250664eabbd73c2c7cc90dd9cd851f433d56013af29e146f869043b7b0&
+
+
+[11/13/2025 6:08 AM] thereapertgm
+original tool from
+https://tekkenmods.com/article/45/encryption-of-usm-files
+
+{Embed}
+https://tekkenmods.com/article/45/encryption-of-usm-files
+Encryption Of USM Files
+This guide will lead you through the process of encrypting (custom) USM files.
+https://images-ext-1.discordapp.net/external/OMITDmVWPnl86NXPcuIubi8IDtcnrL_uQA-Fx0kbmy8/https/dist.tekkenmods.com/dist-cache/1920/3/posts/45/thumbnails/a1e51d9109110d7f-1920x1080.jpg
+
+
+[11/14/2025 2:23 PM] killdubo
+lol it's because i tried before and i could not extract them lol so i thought it is impossible
+
+
+[11/14/2025 2:23 PM] killdubo
+thx anyway
+
+
+[12/8/2025 1:45 AM] killdubo
+i used it but it does not encrypt the video
+
+
+[12/8/2025 1:45 AM] killdubo
+only the audio
+
+
+[12/8/2025 5:08 AM] thereapertgm
+hm
+
+
+[12/8/2025 5:08 AM] thereapertgm
+I dont remember but I think I did used it
+
+
+[12/8/2025 5:08 AM] thereapertgm
+I will check
+
+
+[12/9/2025 3:10 PM] killdubo
+@TheReaperTGM did it worked
+
+
+==============================================================
+Exported 924 message(s)
+==============================================================
